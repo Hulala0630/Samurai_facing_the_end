@@ -1,0 +1,31 @@
+# 一瞬居合
+
+一款越肩视角的 2D 像素武士对决游戏。一阵风、一记刀光，判断对手出手的方向与时机。先在无伤道场练一次，再依次挑战斗笠浪人、白须剑客和玄甲客。
+
+## 先玩，再改
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 直接试玩，不安装引擎 | 克隆或下载仓库后，用桌面浏览器打开 **[play/index.html](play/index.html)**。这是已构建的游戏；GitHub 文件页本身不是在线试玩页。根目录的 `index.html` 则是源码入口。 |
+| 让另一个 agent 接手 | 先读 **[AGENTS.md](AGENTS.md)**：当前动画入口、不能回退的视觉约束、分支协作方式。 |
+| 改代码、运行验证 | **[开发与验收指南](docs/DEVELOPMENT.md)**：依赖、启动命令、手动验收及可选的工作台实测。 |
+| 找实际素材 | **[art-library](art-library/README.md)**：原画、背景、角色动作图集、帧表和音频；[本地素材索引](art-library/catalog.json) 可供脚本读取。 |
+| 对照上次画面 | **[桌面试玩基线图](docs/qa/visual-baseline.jpg)**、[当次六项检查结果](docs/qa/baseline.json)。这是对照，不是用户已最终验收的声明。 |
+
+### 第一次上手
+
+选「无伤练习」，按 **↑ → Z → X**（依次按上、招架、拔刀，不是连按竞速）。练习会等你。正式对决用方向键或 WASD 选势；刀光亮起时，同向 Z 招架，成功后 X 返刀；在开放窗口也能反向 X 抢攻。屏幕按钮同样可用。Esc 暂停，M 静音。
+
+### 开发者快速开始
+
+```sh
+git clone https://github.com/Hulala0630/Samurai_facing_the_end.git
+cd Samurai_facing_the_end
+node tests/verify-handoff.mjs    # 只需 Node，不安装 npm 包即可核对素材、图集与试玩快照
+npm ci
+npm run dev                     # 打开终端打印的本机地址
+```
+
+依赖与锁文件均随仓库提交。修改源码后看开发服务器，不要双击旧的 `play/index.html` 判断修改是否生效。交付前运行 `npm run check` 和 `npm run build`。无需为了试玩而配置工作台、GitHub Pages 或云端账号。
+
+本仓库保留历史迭代；`docs/game-spec.md` 是初建蓝图及后续条款，不表示每一版动画都同时生效。**当前成品以 `Game.ts`（战斗）和 `SwordActor.ts`（角色显示）为准。**

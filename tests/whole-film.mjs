@@ -1,0 +1,7 @@
+await Liko.qa.run(['practice','recoil-opponent','return','quiet','recoil-player'],async qa=>{
+ const click=async k=>{await qa.clickDom(`.field-ui [data-cmd="${k}"]`);Liko.step(1);};const motion=()=>Liko.scripts.Game.qaMotion();
+ await click('train');Liko.step(24);await click('up');Liko.step(20);qa.record('practice',Liko.data.lesson===2&&motion().hero.strip==='raise');await qa.shot('held-in-front');
+ await click('parry');Liko.step(12);await click('draw');qa.stepUntil(()=>Liko.data.foeLife===2,{stepSize:1,maxFrames:30});const m0=motion().opponent;await qa.shot('contact');Liko.step(8);const m1=motion().opponent;await qa.shot('shoulders-react');Liko.step(8);const m2=motion().opponent;await qa.shot('weight-settles');
+ qa.record('recoil-opponent',m0.strip==='recoil'&&m1.strip==='recoil'&&m2.strip==='recoil'&&m0.frame!==m2.frame&&Liko.data.life===5,{f0:m0.frame,f1:m1.frame,f2:m2.frame});Liko.step(43);qa.record('return',Liko.data.mode==='graduated');await click('go');qa.record('quiet',Liko.data.mode==='duel'&&document.querySelector('.coach').classList.contains('ui-hidden'));
+ Liko.scripts.Game.qaRival(2);qa.stepUntil(()=>Liko.data.phase==='open',{stepSize:2,maxFrames:210});await qa.shot('armored-stance');qa.stepUntil(()=>Liko.data.life===3,{stepSize:1,maxFrames:60});let a=motion().hero;Liko.step(15);let b=motion().hero;await qa.shot('player-recoil');Liko.step(10);let c=motion().hero;qa.record('recoil-player',a.strip==='recoil'&&b.strip==='recoil'&&c.strip==='recoil'&&a.frame!==c.frame&&Liko.data.foeLife===4,{a:a.frame,b:b.frame,c:c.frame});
+});
