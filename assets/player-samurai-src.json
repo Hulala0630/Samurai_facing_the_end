@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/7a61250363c4638be292a8489973eb5a120ea878ee97ed8d3c81529894f3eebe.webp",
+  "meta": {
+    "width": 266,
+    "facing": "right",
+    "height": 400
+  },
+  "type": "image",
+  "source": {
+    "taskId": "1d2225d3-929f-5809-aa44-c0921ff4de19",
+    "outputId": "player-samurai-src"
+  },
+  "version": 1,
+  "description": "完整单个剑客严格侧面面向右，长马尾、白色短羽织、黑袴，手扶腰间长刀鞘，双脚站立蓄势。完整全身，无地影，无其他图形。",
+  "displayName": "player-samurai-src"
+}

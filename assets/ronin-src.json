@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/be910d1c75790935b20190dbce90073f42dd8c4385f9e759f196680d6b669f9a.webp",
+  "meta": {
+    "width": 220,
+    "facing": "left",
+    "height": 400
+  },
+  "type": "image",
+  "source": {
+    "taskId": "2e4798b7-c831-57a8-a3ca-62e54c2a2f6a",
+    "outputId": "ronin-src"
+  },
+  "version": 1,
+  "description": "完整单个原创浪人侧面朝左，宽扁旧斗笠，深灰褴褛羽织，黑袴，腰间一柄带鞘刀，中性站姿，双足完整，无地影。",
+  "displayName": "ronin-src"
+}

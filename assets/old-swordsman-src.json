@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/9cc4ce5b272e6163c7429e07fce2a06340ca32371efc216fb2343ce9c42395f5.webp",
+  "meta": {
+    "width": 273,
+    "facing": "left",
+    "height": 400
+  },
+  "type": "image",
+  "source": {
+    "taskId": "6a3d4527-97d7-5972-af36-d8cce250e4b8",
+    "outputId": "old-swordsman-src"
+  },
+  "version": 1,
+  "description": "完整单个瘦削老剑客侧面朝左，长白须，苍白短披风与黑色旧衣，腰佩有鞘细刀，微驼背，双足完整，无地影。",
+  "displayName": "old-swordsman-src"
+}

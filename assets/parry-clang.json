@@ -1,0 +1,13 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/sfx/sfx-b3d80e67-c7b0-45de-bd0c-19d8e1f2b2b0.mp3",
+  "meta": {
+    "duration": 0.254
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "609b4a76-699c-57d0-a71e-396d7df1d994",
+    "outputId": "sfx-b3d80e67-c7b0-45de-bd0c-19d8e1f2b2b0.mp3"
+  },
+  "version": 1,
+  "description": "两片金属接触的一声清脆的铮，利落清晰，有短促的自然消散，无人声或配乐。"
+}

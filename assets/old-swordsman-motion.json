@@ -1,0 +1,72 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/9cc4ce5b272e6163c7429e07fce2a06340ca32371efc216fb2343ce9c42395f5.webp",
+  "meta": {
+    "width": 300,
+    "facing": "left",
+    "height": 440,
+    "actions": [
+      {
+        "id": "cut-up",
+        "fps": 16,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/6e490aab-3940-5bb6-a11e-faad18cf216e/98315a81d56c0b865f303ddefcebe6b95072060f579a95e44dd9cc8eb25deaa3/c223043df224c65f88d476383e9c82a6b1d32fb196331ae61384b9a34e5db145.json",
+        "loop": false,
+        "offset": [
+          364.878,
+          416.3902
+        ],
+        "duration": 0.75
+      },
+      {
+        "id": "cut-down",
+        "fps": 16,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/6e490aab-3940-5bb6-a11e-faad18cf216e/23b163cadc0591d6c53b747ca1667081c30ea3dd81f63420e11b3efc77eccf0b/33903ac1eba8e652735407c4615c73dcd46bfd88071fa669e5a50ecac77a9b22.json",
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75
+      },
+      {
+        "id": "cut-left",
+        "fps": 16,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/6e490aab-3940-5bb6-a11e-faad18cf216e/bc512bb113683999998096cd2c95029f640ec8ae0a094b5c7a86f86f4fb22d75/14a655f768bc003e31de2c88a7bd7dc7e403b459f7e3849c4073cfc7e50dc2b5.json",
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75
+      },
+      {
+        "id": "cut-right",
+        "fps": 16,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/6e490aab-3940-5bb6-a11e-faad18cf216e/0e13415587b16d3cccd39ab70fbed59f3548f029475d09e3058b532e8e819101/d02e8fcd56e48635ada6d766968d28726a770e431d0df05d1802b00b263015bc.json",
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75
+      },
+      {
+        "id": "stagger",
+        "fps": 16.666666666666668,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/6e490aab-3940-5bb6-a11e-faad18cf216e/0b4586d6ec054f789086be85687ac0265c5db789213b1415b00db9bb981643e8/c7d10625adf5e342217cf760409bea9e190af870f5775a54024f38a0e7f00d52.json",
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.6
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "6e490aab-3940-5bb6-a11e-faad18cf216e"
+  },
+  "version": 1,
+  "description": "old-swordsman-motion",
+  "displayName": "old-swordsman-motion"
+}

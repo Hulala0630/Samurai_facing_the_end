@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/803e063be7378b6ff33e29bb56a7c2ada6347274ee75982ace6922e11b2602c9.webp",
+  "meta": {
+    "width": 1920,
+    "height": 1088,
+    "tileable": "none"
+  },
+  "type": "image",
+  "source": {
+    "taskId": "bf885f0d-5997-5804-a7ad-e520ebd7c619",
+    "outputId": "duel-stage-foreground"
+  },
+  "version": 1,
+  "description": "仅画两侧下角与底缘的几簇浓墨芒草、银色羽穗，斜向同一侧，最中间完全留空，绝大部分无图形，无字，无人物。",
+  "displayName": "duel-stage-foreground"
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/2b2add6e3a05afa6125045ac7d984d168635e4583b134320f1efcdc55c04a065.webp",
+  "meta": {
+    "width": 1920,
+    "height": 1088,
+    "tileable": "none"
+  },
+  "type": "image",
+  "source": {
+    "taskId": "bf885f0d-5997-5804-a7ad-e520ebd7c619",
+    "outputId": "duel-stage-bg"
+  },
+  "version": 1,
+  "description": "空旷的暮秋芒草原，天空和云气占上半画幅，远山用浅薄墨，前中景的横向小径位于底部四分之一处，芒草低而稀，留出中间开阔地面及左上书名位置。无人，无物件。",
+  "displayName": "duel-stage-bg"
+}

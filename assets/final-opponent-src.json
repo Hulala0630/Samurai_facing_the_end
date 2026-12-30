@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/efd581b762298edbf5d24fa18b910e8b9e37c87f92b5d2b91dcc37f11d2120d3.webp",
+  "meta": {
+    "width": 209,
+    "facing": "left",
+    "height": 420
+  },
+  "type": "image",
+  "source": {
+    "taskId": "248e34ca-8d01-57d2-a8f8-9c284e90735a",
+    "outputId": "final-opponent-src"
+  },
+  "version": 1,
+  "description": "完整单个宽肩对手侧面朝左，深黑具足、绑发、黑色肩甲和厚实佩刀，身姿沉稳，侧脸轮廓清楚，双足完整，无地影。",
+  "displayName": "final-opponent-src"
+}
