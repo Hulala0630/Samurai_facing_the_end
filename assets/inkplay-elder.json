@@ -1,0 +1,61 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/193c715b4bd252ac0cbc5861e52a363b7cdda4f706a3f77a63bab2cb3c9700a6.webp",
+  "meta": {
+    "width": 640,
+    "facing": "down",
+    "height": 562,
+    "actions": [
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/936bd960-d70e-5767-a0e1-61bbbaecdae6/ad71e2047ba2966ff702c6276813f5458a03cee053b54f5adfdb4d748cafe27e/74ba845fb39c2210c860b6d52579e197f58a0db7172c94f1208024412ebd2888.json",
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/936bd960-d70e-5767-a0e1-61bbbaecdae6/305c38ac1ef7ea5caf8d23733f69b9a8092adb51043a904ccfbf854d9f4c055d/5a82786cba4b77bf6a9104996b66bd046e4f56debcbba79ff9f55f9f4accba48.json",
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/936bd960-d70e-5767-a0e1-61bbbaecdae6/9c41215326c4bb7722195240c26c31a34a733d3ba5c21eee1f6dee7a40254bd3/62573b5481dfcac247b1bb00f1aa00cd8f6df77a2ec90cecc03678d46464b518.json",
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/936bd960-d70e-5767-a0e1-61bbbaecdae6/3e546dd29970181c4d98367cb86d486932eb20830989a0dd246e9fd1aa8acb37/f50c8f3acc4b3faa28b56285916aa3d843c53df17c95e9b69bf978f9af7eb428.json",
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "936bd960-d70e-5767-a0e1-61bbbaecdae6"
+  },
+  "version": 1,
+  "description": "inkplay-elder",
+  "displayName": "inkplay-elder"
+}

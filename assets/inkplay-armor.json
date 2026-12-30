@@ -1,0 +1,72 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/fc3416ffafd3a3dc0d7e2825b88fea84da16e9ff14aa273fd856ab249fff5777.webp",
+  "meta": {
+    "width": 640,
+    "facing": "down",
+    "height": 596,
+    "actions": [
+      {
+        "id": "recoil",
+        "fps": 18.571428571428573,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/8419b382-105a-5dbb-a50e-89ad0294c6f8/7098f14529a937fc89d58c5d273a2ac02b95bb9997a8f8c7d22197666d6ae9b8/b065ddb46bbcfb9ecfd7b00c7ab85201434271d678fc09ac77e3223021516e16.json",
+        "loop": false,
+        "offset": [
+          544.4604,
+          501.7266
+        ],
+        "duration": 0.7
+      },
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/8419b382-105a-5dbb-a50e-89ad0294c6f8/1521eb1d060a3d66f5896d3ae66cf816a8a59e69209562ffedb623a6f2149924/496a13909fa07de16ea9a66fb8e2f57f080c71dc9d7c3b25e8893dc99e1c466a.json",
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/8419b382-105a-5dbb-a50e-89ad0294c6f8/4b0fd650a4637acdab90d4395a6fedcda033ca179e445ed8ea49f60f5c75e6ca/e06388eb89c1154d09500f2309d775bd0d15f177d33be0772c81d701d778008d.json",
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/8419b382-105a-5dbb-a50e-89ad0294c6f8/cc7a6b57755babf9ad2473be42daee1766b1bc16d0502d8f1fed3598c03ffe34/0549f6b3194bc27ae38a6ae056f17e4c3d3800063735fb970ccc7790de5aa0ec.json",
+        "loop": false,
+        "offset": [
+          535.1589,
+          494.4743
+        ],
+        "duration": 0.54
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/8419b382-105a-5dbb-a50e-89ad0294c6f8/2aaca425f4d3c9e0e8e247e65b31ba27e1710337912a21b6e50f542a70375342/a9a46d40df3b2e05c74e3c18f26d5415500c8058fa0347b607eec00b657af727.json",
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "8419b382-105a-5dbb-a50e-89ad0294c6f8"
+  },
+  "version": 1,
+  "description": "inkplay-armor",
+  "displayName": "inkplay-armor"
+}

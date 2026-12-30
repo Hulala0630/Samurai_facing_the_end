@@ -42,7 +42,7 @@ private renderTime=-1;private field!:DepthField;private blades:SwordActor[]=[];p
   const u=clamp(this.lead/.116),pushH=chargingH?u:hitE?pulse(.45):0,pushE=chargingE?u:hitH?pulse(.42):0;
   this.field.updateInput(t,this.dir==='left'?-.88:this.dir==='right'?.88:Math.sin(t*.45)*.31,Math.max(pushH,pushE,clash?.55:0));const m=this.field.shift(.67),near=this.field.shift(1.14);
   const lock=bound||clash,press=lock?.80:opened?.20:0;let ex=1300+m[0]-pushE*308-pushH*70-press*145,ey=850+m[1]+pushE*95+press*66;
-  let hx=344+near[0]+pushH*124-(hitH?16*pulse(.3):0),hy=1122;const eh=[474,458,489][this.round]+pushE*124+press*70,hh=704;
+  let hx=344+near[0]+pushH*124-(hitH?16*pulse(.3):0),hy=1122;const eh=[474,458,489][this.round]+(cutE?30:0)*pushE+press*24,hh=704;
   // Each visible fighter is exactly one complete armed sprite. No procedural hand or blade exists in the scene graph.
   const actual=p==='fake'?this.fake:this.incoming;const es:ArmedState=cutE?'swing':hitE?'hurt':lock?'bind':read?actual:'idle';const hs:ArmedState=cutH?'swing':hitH?'hurt':lock?'bind':live?this.dir:'idle';
   const ef=chargingE?.14+.255*u:cutE?.395+.605*clamp(a/.51):0,hf=chargingH?.22*u:cutH?miss?clamp(a/.48):.22+.78*clamp(a/.50):0;
