@@ -1,0 +1,39 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/4ccaffee323efbac3b47b25c82d3b77f9f15c46813ba51cd7a245f4d97b37016.webp",
+  "meta": {
+    "width": 558,
+    "facing": "up",
+    "height": 600,
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/a87302af-436a-5694-a8f2-444c21f67ab2/42e327075f840857b6468ef6896376ce61cbcade98451d3973e5e2d399aad7d4/89e8fa7d7560bbd98fa886ee3f3118ea7d3d426467a89df030271a484fd01704.json",
+        "loop": false,
+        "offset": [
+          355.5041,
+          238.626
+        ],
+        "duration": 0.72
+      },
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/a87302af-436a-5694-a8f2-444c21f67ab2/6f32d470655af626a1d8734d442f785940837285fde91b7969209e3fbe709251/83c73304795cb0e7539a83a7103acdcabebc607927bf37b67065d5b0269cbfa3.json",
+        "loop": false,
+        "offset": [
+          355.7555,
+          238.7948
+        ],
+        "duration": 0.58
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "a87302af-436a-5694-a8f2-444c21f67ab2"
+  },
+  "version": 1,
+  "description": "pixel-hero-acting",
+  "displayName": "pixel-hero-acting"
+}
