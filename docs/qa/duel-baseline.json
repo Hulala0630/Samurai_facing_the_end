@@ -1,0 +1,43 @@
+{
+  "scope": "Desktop teaching and recoil regression, not a full three-opponent or mobile run.",
+  "gameplayCommit": "adb875a",
+  "viewport": [
+    1280,
+    720
+  ],
+  "result": "PASS",
+  "sourceHash": "fc473f984e61cbe95af1bb92458fdadbee0ba3ce8697b15fab43c32778bfe493",
+  "previewSha256": "ded7e7a7fa88993338c89bdd909afbb79c68ae5f62de2d266df6d8f89a92305f",
+  "checks": [
+    {
+      "name": "boot",
+      "ok": true,
+      "detail": "game,hud"
+    },
+    {
+      "name": "practice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recoil-opponent",
+      "ok": true,
+      "detail": "{\"f0\":\"ronin:recoil:1\",\"f1\":\"ronin:recoil:2\",\"f2\":\"ronin:recoil:5\"}"
+    },
+    {
+      "name": "return",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quiet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recoil-player",
+      "ok": true,
+      "detail": "{\"a\":\"hero:recoil:1\",\"b\":\"hero:recoil:5\",\"c\":\"hero:recoil:8\"}"
+    }
+  ]
+}

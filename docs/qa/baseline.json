@@ -1,13 +1,12 @@
 {
-  "scope": "Desktop teaching and recoil regression, not a full three-opponent or mobile run.",
-  "gameplayCommit": "adb875a",
+  "scope": "问剑篇：桌面自由拜访、对话、指定切磋、集齐三页与守灯尾声。未测三场完整胜负及移动端。",
+  "sourceHash": "1f14fb9edf889c6b78d501ea041973d8b21f76a5695566d7b3eac6e62e4e1da3",
+  "previewSha256": "7c77ee3c1eb00996c40e79065c598abbe0e3ec49d981e50ada175e17e5928173",
   "viewport": [
     1280,
     720
   ],
   "result": "PASS",
-  "sourceHash": "fc473f984e61cbe95af1bb92458fdadbee0ba3ce8697b15fab43c32778bfe493",
-  "previewSha256": "ded7e7a7fa88993338c89bdd909afbb79c68ae5f62de2d266df6d8f89a92305f",
   "checks": [
     {
       "name": "boot",
@@ -15,29 +14,29 @@
       "detail": "game,hud"
     },
     {
-      "name": "practice",
+      "name": "free-visit",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "recoil-opponent",
-      "ok": true,
-      "detail": "{\"f0\":\"ronin:recoil:1\",\"f1\":\"ronin:recoil:2\",\"f2\":\"ronin:recoil:5\"}"
-    },
-    {
-      "name": "return",
+      "name": "conversation",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "quiet",
+      "name": "selected-duel",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "recoil-player",
+      "name": "keepsakes",
       "ok": true,
-      "detail": "{\"a\":\"hero:recoil:1\",\"b\":\"hero:recoil:5\",\"c\":\"hero:recoil:8\"}"
+      "detail": ""
+    },
+    {
+      "name": "ending",
+      "ok": true,
+      "detail": ""
     }
   ]
 }

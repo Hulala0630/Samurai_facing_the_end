@@ -1,0 +1,6 @@
+await Liko.qa.run(['free-visit','conversation','selected-duel','keepsakes','ending'],async qa=>{
+ const click=async c=>{const s=c==='road'?(Liko.data.mode==='journey'?'.story-return':'.road-back'):`.field-ui [data-cmd="${c}"]`;await qa.clickDom(s);Liko.step(2);};const opt=i=>click('option'+i);
+ await click('journey');await opt(0);await opt(2);qa.record('free-visit',Liko.data.stageNo===2&&Liko.data.storyPage==='talk'&&Liko.data.winMask===0);await qa.shot('visit-at-the-pass');
+ await opt(1);qa.record('conversation',Liko.data.replyNo===1&&Liko.data.storyPage==='reply'&&document.querySelector('.story-text').textContent.includes('提灯'));await opt(1);qa.record('selected-duel',Liko.data.stageNo===2&&Liko.data.mode==='duel'&&Liko.data.foeLife===4&&document.querySelector('.coach').classList.contains('ui-hidden'));await qa.shot('chosen-opponent');await click('pause');await click('road');
+ await opt(1);await opt(0);await opt(0);await opt(0);await opt(0);await opt(2);await opt(0);await opt(2);await opt(2);await opt(0);await opt(3);qa.record('keepsakes',Liko.data.storyPage==='journal'&&Liko.data.bondMask===7&&Liko.data.winMask===0);await qa.shot('three-keepsakes');await opt(0);await opt(2);qa.record('ending',Liko.data.storyPage==='coda'&&Liko.data.endingNo===2&&document.querySelector('.story-text').textContent.includes('天亮'));
+});
