@@ -8,9 +8,10 @@ export class HudUi extends UiScript{
  private value<T>(k:string,d:T){return (this.stage.data.get(k) as T|undefined)??d;}
  private show(s:string,v:boolean){this.setClass(s,'ui-hidden',!v);}
  private story(){const page=this.value<string>('storyPage','prologue'),n=this.value('speakerNo',0),b=this.value<number>('bondMask',0),w=this.value('winMask',0),seen=this.value('seenMask',0),p=paths[n],j=this.value('replyNo',0),e=endings[this.value('endingNo',0)];let seal='行',k='',h='',text='',choices:string[]=[],hint='',loc='芒原路口';
+  this.show('.walk-hud',page==='road');this.show('.story-scroll',page!=='road');this.root.classList.toggle('in-conversation',page==='talk'||page==='reply'||page==='keepsake');if(page==='road'){const near=this.value<number>('nearby',-1);this.setText('.travel-loc',near<0?'芒原三岔路':paths[near].place);this.setText('.travel-progress',`见闻 ${count(b)}／3`);this.setText('.walk-hint',near>=0?`${paths[near].name}就在身旁，可按 E 交谈。`:this.value('walked',false)?'方向键 / WASD 行走　·　也可点击地面前往':'大病初愈，你带着未写完的剑谱来到芒原。方向键 / WASD 或点击地面行走。');this.show('.meet',near>=0);if(near>=0)this.setText('.meet',`与${paths[near].name}交谈  E`);return;}
   switch(page){
    case 'prologue':seal='序';k='病中行记　／　冬至前';h='那页空白';loc='芒原入口';text='上一次发病，你卧了整整一个月。如今能下床了，提笔写自己的剑谱，写到「我为何学剑」，笔却停了。\n\n你把药包和那页空纸一道收入怀中。渡口、松亭、旧关，三处都还亮着灯。';choices=['收起空纸，走入芒原'];hint='此行不计时，想歇就歇。';break;
-   case 'road':k='行路图　／　自由拜访';h='风从哪边来';text=b===0?'渡口有人在编草鞋，松亭下冒着茶烟。再往远处，是关门边一盏不肯熄的灯。':b===7?'三页见闻已齐。你可以再去见一个人，也可以打开手记，写下自己的答案。':'你坐在路边缓了一会儿。怀里的纸不再全是空白，芒草间还有路。';choices=paths.map((v,i)=>`${v.place} · ${v.name}　${(w&(1<<i))?'已切磋':(b&(1<<i))?'已留记':(seen&(1<<i))?'再访':'拜访'}`);choices.push(b===7?'翻开手记 · 写下答案':`翻开手记 · ${count(b)}／3`);hint='可随时离开，先见谁由你决定。';break;
+   
    case 'talk':seal=p.seal;k=p.place+'　／　'+p.school;h=p.name;loc=p.place;text=(b&(1<<n))?['浪人抬起斗笠：「那双鞋还合脚么？过来坐。」「你想说话也行，想试剑也行。」','炉上温着一壶茶。剑客把那只好碗摆在你面前：「来，这次你先开口。」','玄甲客把灯挂高了一寸。「见过你的脚印。今天是来陪我，还是来切磋？」'][n]:p.open;choices=[...p.ask,p.favor,'邀他切磋'];hint=p.school+' · '+p.aim;break;
    case 'reply':seal=p.seal;k=p.school+'　／　交谈';h=p.ask[j];loc=p.place;text=p.answer[j];choices=[p.favor,'邀他切磋','再问一句'];hint='你可以只与他相处。';break;
    case 'keepsake':seal='记';k='病中手记　／　'+p.place;h=p.image;loc=p.place;text=this.value('memoryLine',p.after);choices=['回到芒原', (w&(1<<n))?'再度切磋':'也想试试他的剑'];hint='已记下「'+p.word+'」';break;

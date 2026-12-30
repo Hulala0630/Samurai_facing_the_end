@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/0ae6df880a7eee7c4dd20c33a99b4625cc6bd12953076c37671520e683ef483b.webp",
+  "meta": {
+    "width": 420,
+    "height": 276
+  },
+  "type": "image",
+  "source": {
+    "taskId": "c57a0d6f-40bb-50de-a7d5-299344946ab8",
+    "outputId": "trail-ferry-boat"
+  },
+  "version": 1,
+  "description": "一只日本古木扁底渡船，船头朝右上、纵斜停靠，舟身棕黑，内有木座、草席和一把桨，一个独立完整舟体，无水面、地台与阴影。",
+  "displayName": "trail-ferry-boat"
+}

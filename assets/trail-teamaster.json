@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/d2956192a3490664132c91197b956ff9b3db44026a35cf0c7356fbde6c136204.webp",
+  "meta": {
+    "width": 127,
+    "facing": "down",
+    "height": 256
+  },
+  "type": "image",
+  "source": {
+    "taskId": "30e28ded-9195-5b61-a4bb-8580bead3783",
+    "outputId": "trail-teamaster"
+  },
+  "version": 1,
+  "description": "白发盘髻、醒目银白长眉与长须的老剑客，墨蓝披肩和灰袴，手捧一只朴素小茶碗，微斜朝左下站立。",
+  "displayName": "trail-teamaster"
+}

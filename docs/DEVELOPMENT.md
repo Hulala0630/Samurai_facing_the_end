@@ -26,7 +26,7 @@ npm run build                  # TypeScript 检查 + Vite 正式构建；产物�
 
 ## 问剑篇的最短实测
 
-当前分支从「踏上旅途」进入芒原。直接首访关隘、与玄甲客交谈后邀约，确认实战是所选人物且没有中央教学条；暂停后可回到路口自由改选。分别与三人相处，在手记中写下答案。当前可复跑的场景是 `tests/ask-sword.mjs`，当前报告与拼图在 `docs/qa/baseline.json`、`docs/qa/visual-baseline.jpg`。沿用下文工作台命令时，把输入脚本换为 `tests/ask-sword.mjs` 即可。
+开场应可直接用键盘驱动地图小人。先在远处尝试交谈（不可触发），走近渡口后按 E；对话里确认仍显示地图，邀战后应仅显示越肩战场，暂停离开或结算返回后位置不变。手记可在原地翻阅。地图与遮挡在 `TrailMap.ts`，行走逐帧取样在 `TrailWalk.ts`，主状态在 `Game.ts`。当前可复跑的场景为 `tests/trail-map.mjs`；旧的 `ask-sword.mjs` 是上一版菜单入口的历史记录。
 
 ## 原版交锋的历史回归（问剑篇已替换线性剧情入口）
 

@@ -1,0 +1,28 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/bef35d158d805d8f495b56b46b34cd00f71772f97fb24d738441243eebdbe52d.webp",
+  "meta": {
+    "width": 136,
+    "facing": "right",
+    "height": 256,
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/3076950d-a4a2-5993-adb7-4ad88dd53bcd/aa8d26ec06895fa78140315e312c6ec27342862933258a25ebfdd49f427a96ba/81e7d46159d98362f50a5e0d19d2c312a29d6556bb42db23a162585058236db3.json",
+        "loop": true,
+        "offset": [
+          32.4609,
+          63.2428
+        ],
+        "duration": 0.75
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "3076950d-a4a2-5993-adb7-4ad88dd53bcd"
+  },
+  "version": 1,
+  "description": "trail-stride-side",
+  "displayName": "trail-stride-side"
+}

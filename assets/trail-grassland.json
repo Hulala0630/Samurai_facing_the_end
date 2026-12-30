@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/f7321af1b3099510c6058dc8d11e177f9f9b35df3fa382985171c06a4ecb49e7.webp",
+  "meta": {
+    "width": 1536,
+    "height": 1024,
+    "tileable": "none"
+  },
+  "type": "image",
+  "source": {
+    "taskId": "98420c06-4e33-5aca-a430-e9e54f6ae877",
+    "outputId": "trail-grassland"
+  },
+  "version": 1,
+  "description": "俯拍一整片连续平坦的日本深秋芒原草地，填满画幅。中下及中心是柔和的灰橄榄苔草、浅褐细土和稀疏米色芒草，地面可供小人自由行走；边角有稍密的低矮草束和扁石。从西北来的温暖晨光，远端轻微冷雾，精美地表像素纹理，视觉安静。无地平线、无天空、无人、无路、无河流、无房屋、无任何高障碍、无边框。",
+  "displayName": "trail-grassland"
+}

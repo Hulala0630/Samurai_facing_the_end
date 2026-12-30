@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/a952dab0cf92f3ad871ebb659b2ef9a6cf159e831c28095e542f1917c1f6f6cc.webp",
+  "meta": {
+    "width": 114,
+    "facing": "down",
+    "height": 256
+  },
+  "type": "image",
+  "source": {
+    "taskId": "a7947266-d4ec-52d1-a4a7-c9b2cb2735ed",
+    "outputId": "trail-wanderer-front"
+  },
+  "version": 1,
+  "description": "唯一无名武士主角，黑高马尾，米白羽织，深靛袴，腰畔佩短鞘与小药袋，双脚错开，朝南面对观者，病后清瘦的面颊，双手自然垂下。",
+  "displayName": "trail-wanderer-front"
+}

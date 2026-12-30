@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/4a6eb2fb521c17063a30daef2590b4a73821b404a421baf8c4aefc8c6e5ac8d6.webp",
+  "meta": {
+    "width": 223,
+    "facing": "down",
+    "height": 256
+  },
+  "type": "image",
+  "source": {
+    "taskId": "2eea0a10-dafd-590c-a2e0-3b7af7a654ad",
+    "outputId": "trail-warden"
+  },
+  "version": 1,
+  "description": "守关人，厚重的墨青层叠具足，黑色带护颈的古日本兜，护肩和甲面少量青灰高光，身体宽壮，面向左下站立。",
+  "displayName": "trail-warden"
+}

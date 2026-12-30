@@ -1,7 +1,7 @@
 {
-  "scope": "问剑篇：桌面自由拜访、对话、指定切磋、集齐三页与守灯尾声。未测三场完整胜负及移动端。",
-  "sourceHash": "1f14fb9edf889c6b78d501ea041973d8b21f76a5695566d7b3eac6e62e4e1da3",
-  "previewSha256": "7c77ee3c1eb00996c40e79065c598abbe0e3ec49d981e50ada175e17e5928173",
+  "scope": "桌面地图入口、步行、对话、视角切换、从对决返回原位与点击移动。未测全部胜负及手机专项。",
+  "sourceHash": "6e871f29b1b98e41f4ade14b51ab0457307b7931cce0e996ea2a6e33d58a216d",
+  "previewSha256": "fcde9db72d36a6b2327ae22cca6854cf936b24969a7f200715ed305cd2efcb7c",
   "viewport": [
     1280,
     720
@@ -14,29 +14,29 @@
       "detail": "game,hud"
     },
     {
-      "name": "free-visit",
+      "name": "map-entry",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "conversation",
+      "name": "walk-and-talk",
+      "ok": true,
+      "detail": "{\"x0\":1240,\"x\":804.5000000000014,\"y\":870,\"near\":0}"
+    },
+    {
+      "name": "duel-view",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "selected-duel",
+      "name": "return-position",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "keepsakes",
+      "name": "point-walk",
       "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "ending",
-      "ok": true,
-      "detail": ""
+      "detail": "{\"x\":981.5790887509787,\"before\":804.5000000000014}"
     }
   ]
 }

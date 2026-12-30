@@ -954,5 +954,106 @@
   "wind-ambience": {
     "type": "sfx",
     "file": "audio/wind-ambience.mp3"
+  },
+  "trail-warden": {
+    "type": "image",
+    "file": "images/trail-warden.webp"
+  },
+  "trail-grassland": {
+    "type": "image",
+    "file": "images/trail-grassland.webp"
+  },
+  "trail-old-gate": {
+    "type": "image",
+    "file": "images/trail-old-gate.webp"
+  },
+  "trail-teamaster": {
+    "type": "image",
+    "file": "images/trail-teamaster.webp"
+  },
+  "trail-black-pine": {
+    "type": "image",
+    "file": "images/trail-black-pine.webp"
+  },
+  "trail-tea-pavilion": {
+    "type": "image",
+    "file": "images/trail-tea-pavilion.webp"
+  },
+  "trail-wanderer-side": {
+    "type": "image",
+    "file": "images/trail-wanderer-side.webp"
+  },
+  "trail-wanderer-back": {
+    "type": "image",
+    "file": "images/trail-wanderer-back.webp"
+  },
+  "trail-ferry-boat": {
+    "type": "image",
+    "file": "images/trail-ferry-boat.webp"
+  },
+  "trail-wanderer-front": {
+    "type": "image",
+    "file": "images/trail-wanderer-front.webp"
+  },
+  "trail-ferryman": {
+    "type": "image",
+    "file": "images/trail-ferryman.webp"
+  },
+  "trail-stride-front": {
+    "type": "posterAnimation",
+    "poster": "images/trail-wanderer-front.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          34.0583,
+          47.275
+        ],
+        "duration": 0.75,
+        "image": "animations/trail-stride-front/walk.webp",
+        "atlas": "animations/trail-stride-front/walk.json",
+        "frames": 9
+      }
+    ]
+  },
+  "trail-stride-side": {
+    "type": "posterAnimation",
+    "poster": "images/trail-wanderer-side.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          32.4609,
+          63.2428
+        ],
+        "duration": 0.75,
+        "image": "animations/trail-stride-side/walk.webp",
+        "atlas": "animations/trail-stride-side/walk.json",
+        "frames": 9
+      }
+    ]
+  },
+  "trail-stride-back": {
+    "type": "posterAnimation",
+    "poster": "images/trail-wanderer-back.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          95.1299,
+          65.7402
+        ],
+        "duration": 0.75,
+        "image": "animations/trail-stride-back/walk.webp",
+        "atlas": "animations/trail-stride-back/walk.json",
+        "frames": 9
+      }
+    ]
   }
 }

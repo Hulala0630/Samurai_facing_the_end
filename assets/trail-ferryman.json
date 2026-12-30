@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/948e7d6f1a8a7c8d386da9c3ab54f4a8f28c73f14099fa1f00a7ab1d837bb1cc.webp",
+  "meta": {
+    "width": 125,
+    "facing": "down",
+    "height": 256
+  },
+  "type": "image",
+  "source": {
+    "taskId": "000a4a5c-1c2a-5f47-aa75-e1cb3bd93ea0",
+    "outputId": "trail-ferryman"
+  },
+  "version": 1,
+  "description": "宽大浅金斗笠遮眉的浪人，灰褐短褂、草绳腰带和草鞋，深青裤腿，抱臂，向右下站立。",
+  "displayName": "trail-ferryman"
+}
