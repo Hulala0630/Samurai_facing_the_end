@@ -1,0 +1,239 @@
+{
+  "frames": {
+    "east_000": {
+      "frame": {
+        "x": 2,
+        "y": 1378,
+        "w": 410,
+        "h": 382
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 342,
+        "y": 316,
+        "w": 410,
+        "h": 382
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_001": {
+      "frame": {
+        "x": 712,
+        "y": 2,
+        "w": 380,
+        "h": 452
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 368,
+        "y": 246,
+        "w": 380,
+        "h": 452
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_002": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 292,
+        "h": 586
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 446,
+        "y": 116,
+        "w": 292,
+        "h": 586
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_003": {
+      "frame": {
+        "x": 298,
+        "y": 2,
+        "w": 410,
+        "h": 467
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 440,
+        "y": 235,
+        "w": 410,
+        "h": 467
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_004": {
+      "frame": {
+        "x": 2,
+        "y": 592,
+        "w": 468,
+        "h": 390
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 468,
+        "h": 390
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_005": {
+      "frame": {
+        "x": 2,
+        "y": 986,
+        "w": 466,
+        "h": 388
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 466,
+        "h": 388
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_006": {
+      "frame": {
+        "x": 474,
+        "y": 592,
+        "w": 466,
+        "h": 390
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 466,
+        "h": 390
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_007": {
+      "frame": {
+        "x": 472,
+        "y": 986,
+        "w": 466,
+        "h": 388
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 466,
+        "h": 388
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_008": {
+      "frame": {
+        "x": 942,
+        "y": 986,
+        "w": 468,
+        "h": 388
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 468,
+        "h": 388
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "east_009": {
+      "frame": {
+        "x": 944,
+        "y": 592,
+        "w": 470,
+        "h": 390
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 404,
+        "y": 314,
+        "w": 470,
+        "h": 390
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    }
+  },
+  "animations": {
+    "east": [
+      "east_000",
+      "east_001",
+      "east_002",
+      "east_003",
+      "east_004",
+      "east_005",
+      "east_006",
+      "east_007",
+      "east_008",
+      "east_009"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "east.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1416,
+      "h": 1762
+    },
+    "scale": "0.640625",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "frameCount": 10,
+        "duration": 0.54
+      }
+    ]
+  }
+}

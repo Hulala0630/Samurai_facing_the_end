@@ -1,0 +1,239 @@
+{
+  "frames": {
+    "raise_000": {
+      "frame": {
+        "x": 3181,
+        "y": 2,
+        "w": 495,
+        "h": 435
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 308,
+        "y": 276,
+        "w": 495,
+        "h": 435
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_001": {
+      "frame": {
+        "x": 2668,
+        "y": 2,
+        "w": 509,
+        "h": 530
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 307,
+        "y": 184,
+        "w": 509,
+        "h": 530
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_002": {
+      "frame": {
+        "x": 324,
+        "y": 2,
+        "w": 394,
+        "h": 720
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 410,
+        "y": 0,
+        "w": 394,
+        "h": 720
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_003": {
+      "frame": {
+        "x": 1700,
+        "y": 2,
+        "w": 310,
+        "h": 717
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 496,
+        "y": 0,
+        "w": 310,
+        "h": 717
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_004": {
+      "frame": {
+        "x": 1380,
+        "y": 2,
+        "w": 316,
+        "h": 718
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 496,
+        "y": 2,
+        "w": 316,
+        "h": 718
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_005": {
+      "frame": {
+        "x": 2014,
+        "y": 2,
+        "w": 322,
+        "h": 712
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 494,
+        "y": 8,
+        "w": 322,
+        "h": 712
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_006": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 318,
+        "h": 722
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 495,
+        "y": 2,
+        "w": 318,
+        "h": 722
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_007": {
+      "frame": {
+        "x": 722,
+        "y": 2,
+        "w": 327,
+        "h": 720
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 490,
+        "y": 6,
+        "w": 327,
+        "h": 720
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_008": {
+      "frame": {
+        "x": 1053,
+        "y": 2,
+        "w": 323,
+        "h": 719
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 491,
+        "y": 6,
+        "w": 323,
+        "h": 719
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "raise_009": {
+      "frame": {
+        "x": 2340,
+        "y": 2,
+        "w": 324,
+        "h": 710
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 488,
+        "y": 10,
+        "w": 324,
+        "h": 710
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    }
+  },
+  "animations": {
+    "raise": [
+      "raise_000",
+      "raise_001",
+      "raise_002",
+      "raise_003",
+      "raise_004",
+      "raise_005",
+      "raise_006",
+      "raise_007",
+      "raise_008",
+      "raise_009"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "raise.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3678,
+      "h": 726
+    },
+    "scale": "0.7736197674",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "frameCount": 10,
+        "duration": 0.54
+      }
+    ]
+  }
+}

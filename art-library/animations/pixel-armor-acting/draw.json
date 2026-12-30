@@ -1,0 +1,303 @@
+{
+  "frames": {
+    "draw_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 393,
+        "h": 569
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 254,
+        "y": 224,
+        "w": 393,
+        "h": 569
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_001": {
+      "frame": {
+        "x": 2,
+        "y": 575,
+        "w": 390,
+        "h": 566
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 226,
+        "w": 390,
+        "h": 566
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_002": {
+      "frame": {
+        "x": 399,
+        "y": 2,
+        "w": 390,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 224,
+        "w": 390,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_003": {
+      "frame": {
+        "x": 396,
+        "y": 575,
+        "w": 366,
+        "h": 561
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 233,
+        "w": 366,
+        "h": 561
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_004": {
+      "frame": {
+        "x": 766,
+        "y": 575,
+        "w": 340,
+        "h": 558
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 270,
+        "y": 240,
+        "w": 340,
+        "h": 558
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_005": {
+      "frame": {
+        "x": 1110,
+        "y": 575,
+        "w": 538,
+        "h": 552
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 280,
+        "w": 538,
+        "h": 552
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_006": {
+      "frame": {
+        "x": 1652,
+        "y": 575,
+        "w": 522,
+        "h": 552
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 280,
+        "w": 522,
+        "h": 552
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_007": {
+      "frame": {
+        "x": 2178,
+        "y": 575,
+        "w": 524,
+        "h": 552
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 170,
+        "y": 280,
+        "w": 524,
+        "h": 552
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_008": {
+      "frame": {
+        "x": 793,
+        "y": 2,
+        "w": 394,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 254,
+        "y": 224,
+        "w": 394,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_009": {
+      "frame": {
+        "x": 1191,
+        "y": 2,
+        "w": 390,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 224,
+        "w": 390,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_010": {
+      "frame": {
+        "x": 1585,
+        "y": 2,
+        "w": 390,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 224,
+        "w": 390,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_011": {
+      "frame": {
+        "x": 1979,
+        "y": 2,
+        "w": 392,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 224,
+        "w": 392,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "draw_012": {
+      "frame": {
+        "x": 2375,
+        "y": 2,
+        "w": 392,
+        "h": 568
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 256,
+        "y": 224,
+        "w": 392,
+        "h": 568
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    }
+  },
+  "animations": {
+    "draw": [
+      "draw_000",
+      "draw_001",
+      "draw_002",
+      "draw_003",
+      "draw_004",
+      "draw_005",
+      "draw_006",
+      "draw_007",
+      "draw_008",
+      "draw_009",
+      "draw_010",
+      "draw_011",
+      "draw_012",
+      "draw_000"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "draw.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2769,
+      "h": 1143
+    },
+    "scale": "1.1850389315",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "frameCount": 14,
+        "duration": 0.72
+      }
+    ]
+  }
+}

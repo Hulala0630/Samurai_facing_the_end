@@ -1,0 +1,261 @@
+{
+  "frames": {
+    "recoil_000": {
+      "frame": {
+        "x": 469,
+        "y": 1104,
+        "w": 458,
+        "h": 492
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 292,
+        "y": 196,
+        "w": 458,
+        "h": 492
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_001": {
+      "frame": {
+        "x": 433,
+        "y": 2,
+        "w": 446,
+        "h": 543
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 338,
+        "y": 145,
+        "w": 446,
+        "h": 543
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_002": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 427,
+        "h": 590
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 332,
+        "y": 98,
+        "w": 427,
+        "h": 590
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_003": {
+      "frame": {
+        "x": 883,
+        "y": 2,
+        "w": 356,
+        "h": 537
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 333,
+        "y": 156,
+        "w": 356,
+        "h": 537
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_004": {
+      "frame": {
+        "x": 1370,
+        "y": 1104,
+        "w": 366,
+        "h": 449
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 319,
+        "y": 246,
+        "w": 366,
+        "h": 449
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_005": {
+      "frame": {
+        "x": 931,
+        "y": 1104,
+        "w": 435,
+        "h": 488
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 296,
+        "y": 202,
+        "w": 435,
+        "h": 488
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_006": {
+      "frame": {
+        "x": 2,
+        "y": 1104,
+        "w": 463,
+        "h": 493
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 294,
+        "y": 198,
+        "w": 463,
+        "h": 493
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_007": {
+      "frame": {
+        "x": 2,
+        "y": 596,
+        "w": 472,
+        "h": 504
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 285,
+        "y": 189,
+        "w": 472,
+        "h": 504
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_008": {
+      "frame": {
+        "x": 478,
+        "y": 596,
+        "w": 472,
+        "h": 504
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 285,
+        "y": 189,
+        "w": 472,
+        "h": 504
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_009": {
+      "frame": {
+        "x": 1243,
+        "y": 2,
+        "w": 472,
+        "h": 505
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 285,
+        "y": 189,
+        "w": 472,
+        "h": 505
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    },
+    "recoil_010": {
+      "frame": {
+        "x": 954,
+        "y": 596,
+        "w": 472,
+        "h": 504
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 285,
+        "y": 189,
+        "w": 472,
+        "h": 504
+      },
+      "sourceSize": {
+        "w": 1112,
+        "h": 834
+      }
+    }
+  },
+  "animations": {
+    "recoil": [
+      "recoil_000",
+      "recoil_001",
+      "recoil_002",
+      "recoil_003",
+      "recoil_004",
+      "recoil_005",
+      "recoil_006",
+      "recoil_007",
+      "recoil_008",
+      "recoil_009",
+      "recoil_010",
+      "recoil_000"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "recoil.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1738,
+      "h": 1599
+    },
+    "scale": "0.8207885305",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "loop": false,
+        "frameCount": 12,
+        "duration": 0.58
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "frames": {
+    "hit_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 274,
+        "h": 411
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 344,
+        "y": 387,
+        "w": 274,
+        "h": 411
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "hit_001": {
+      "frame": {
+        "x": 1173,
+        "y": 2,
+        "w": 338,
+        "h": 370
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 240,
+        "y": 426,
+        "w": 338,
+        "h": 370
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "hit_002": {
+      "frame": {
+        "x": 839,
+        "y": 2,
+        "w": 330,
+        "h": 373
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 248,
+        "y": 425,
+        "w": 330,
+        "h": 373
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "hit_003": {
+      "frame": {
+        "x": 280,
+        "y": 2,
+        "w": 270,
+        "h": 404
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 346,
+        "y": 390,
+        "w": 270,
+        "h": 404
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "hit_004": {
+      "frame": {
+        "x": 554,
+        "y": 2,
+        "w": 281,
+        "h": 403
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 346,
+        "y": 392,
+        "w": 281,
+        "h": 403
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    }
+  },
+  "animations": {
+    "hit": [
+      "hit_000",
+      "hit_001",
+      "hit_002",
+      "hit_003",
+      "hit_004",
+      "hit_000"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "hit.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1513,
+      "h": 415
+    },
+    "scale": "0.9123202068",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "hit",
+        "fps": 17.142857142857142,
+        "loop": false,
+        "frameCount": 6,
+        "duration": 0.35000000000000003
+      }
+    ]
+  }
+}

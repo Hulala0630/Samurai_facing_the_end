@@ -1,0 +1,219 @@
+{
+  "frames": {
+    "stagger_000": {
+      "frame": {
+        "x": 748,
+        "y": 2,
+        "w": 238,
+        "h": 478
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 298,
+        "y": 448,
+        "w": 238,
+        "h": 478
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_001": {
+      "frame": {
+        "x": 248,
+        "y": 2,
+        "w": 246,
+        "h": 486
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 297,
+        "y": 445,
+        "w": 246,
+        "h": 486
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_002": {
+      "frame": {
+        "x": 1457,
+        "y": 2,
+        "w": 309,
+        "h": 418
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 270,
+        "y": 515,
+        "w": 309,
+        "h": 418
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_003": {
+      "frame": {
+        "x": 2060,
+        "y": 2,
+        "w": 304,
+        "h": 402
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 270,
+        "y": 524,
+        "w": 304,
+        "h": 402
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_004": {
+      "frame": {
+        "x": 1770,
+        "y": 2,
+        "w": 286,
+        "h": 404
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 288,
+        "y": 522,
+        "w": 286,
+        "h": 404
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_005": {
+      "frame": {
+        "x": 1221,
+        "y": 2,
+        "w": 232,
+        "h": 448
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 306,
+        "y": 478,
+        "w": 232,
+        "h": 448
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_006": {
+      "frame": {
+        "x": 990,
+        "y": 2,
+        "w": 227,
+        "h": 472
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 303,
+        "y": 458,
+        "w": 227,
+        "h": 472
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_007": {
+      "frame": {
+        "x": 498,
+        "y": 2,
+        "w": 246,
+        "h": 479
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 297,
+        "y": 452,
+        "w": 246,
+        "h": 479
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "stagger_008": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 242,
+        "h": 487
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 301,
+        "y": 444,
+        "w": 242,
+        "h": 487
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    }
+  },
+  "animations": {
+    "stagger": [
+      "stagger_000",
+      "stagger_001",
+      "stagger_002",
+      "stagger_003",
+      "stagger_004",
+      "stagger_005",
+      "stagger_006",
+      "stagger_007",
+      "stagger_008",
+      "stagger_000"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "stagger.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2366,
+      "h": 491
+    },
+    "scale": "0.7933333333",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "stagger",
+        "fps": 16.666666666666668,
+        "loop": false,
+        "frameCount": 10,
+        "duration": 0.6
+      }
+    ]
+  }
+}

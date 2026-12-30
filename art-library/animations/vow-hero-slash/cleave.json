@@ -1,0 +1,303 @@
+{
+  "frames": {
+    "cleave_000": {
+      "frame": {
+        "x": 1484,
+        "y": 1370,
+        "w": 492,
+        "h": 421
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 271,
+        "y": 202,
+        "w": 492,
+        "h": 421
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_001": {
+      "frame": {
+        "x": 2,
+        "y": 1798,
+        "w": 490,
+        "h": 420
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 202,
+        "w": 490,
+        "h": 420
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_002": {
+      "frame": {
+        "x": 2,
+        "y": 490,
+        "w": 1280,
+        "h": 448
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 176,
+        "w": 1280,
+        "h": 448
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_003": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 1060,
+        "h": 484
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 218,
+        "y": 140,
+        "w": 1060,
+        "h": 484
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_004": {
+      "frame": {
+        "x": 1066,
+        "y": 2,
+        "w": 1048,
+        "h": 456
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 228,
+        "y": 168,
+        "w": 1048,
+        "h": 456
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_005": {
+      "frame": {
+        "x": 1286,
+        "y": 490,
+        "w": 806,
+        "h": 432
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 248,
+        "y": 192,
+        "w": 806,
+        "h": 432
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_006": {
+      "frame": {
+        "x": 2,
+        "y": 942,
+        "w": 492,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 270,
+        "y": 200,
+        "w": 492,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_007": {
+      "frame": {
+        "x": 498,
+        "y": 942,
+        "w": 490,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 200,
+        "w": 490,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_008": {
+      "frame": {
+        "x": 992,
+        "y": 942,
+        "w": 490,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 200,
+        "w": 490,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_009": {
+      "frame": {
+        "x": 1486,
+        "y": 942,
+        "w": 490,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 200,
+        "w": 490,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_010": {
+      "frame": {
+        "x": 2,
+        "y": 1370,
+        "w": 490,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 200,
+        "w": 490,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_011": {
+      "frame": {
+        "x": 496,
+        "y": 1370,
+        "w": 490,
+        "h": 424
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 200,
+        "w": 490,
+        "h": 424
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    },
+    "cleave_012": {
+      "frame": {
+        "x": 990,
+        "y": 1370,
+        "w": 490,
+        "h": 422
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 272,
+        "y": 202,
+        "w": 490,
+        "h": 422
+      },
+      "sourceSize": {
+        "w": 1280,
+        "h": 720
+      }
+    }
+  },
+  "animations": {
+    "cleave": [
+      "cleave_000",
+      "cleave_001",
+      "cleave_002",
+      "cleave_003",
+      "cleave_004",
+      "cleave_005",
+      "cleave_006",
+      "cleave_007",
+      "cleave_008",
+      "cleave_009",
+      "cleave_010",
+      "cleave_011",
+      "cleave_012",
+      "cleave_000"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "cleave.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2116,
+      "h": 2220
+    },
+    "scale": "0.824742268",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "frameCount": 14,
+        "duration": 0.72
+      }
+    ]
+  }
+}

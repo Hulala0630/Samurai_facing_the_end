@@ -1,0 +1,113 @@
+{
+  "frames": {
+    "guard-down_000": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 272,
+        "h": 408
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 344,
+        "y": 388,
+        "w": 272,
+        "h": 408
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-down_001": {
+      "frame": {
+        "x": 1460,
+        "y": 2,
+        "w": 580,
+        "h": 338
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 242,
+        "y": 464,
+        "w": 580,
+        "h": 338
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-down_002": {
+      "frame": {
+        "x": 278,
+        "y": 2,
+        "w": 594,
+        "h": 365
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 242,
+        "y": 464,
+        "w": 594,
+        "h": 365
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-down_003": {
+      "frame": {
+        "x": 876,
+        "y": 2,
+        "w": 580,
+        "h": 352
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 242,
+        "y": 464,
+        "w": 580,
+        "h": 352
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    }
+  },
+  "animations": {
+    "guard-down": [
+      "guard-down_000",
+      "guard-down_001",
+      "guard-down_002",
+      "guard-down_003"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "guard-down.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2042,
+      "h": 412
+    },
+    "scale": "0.9056603774",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "guard-down",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "frameCount": 4,
+        "duration": 0.21999999999999997
+      }
+    ]
+  }
+}

@@ -1,0 +1,958 @@
+{
+  "breath-armor-body": {
+    "type": "image",
+    "file": "images/breath-armor-body.webp"
+  },
+  "breath-elder-body": {
+    "type": "image",
+    "file": "images/breath-elder-body.webp"
+  },
+  "breath-hero-body": {
+    "type": "image",
+    "file": "images/breath-hero-body.webp"
+  },
+  "breath-ronin-body": {
+    "type": "image",
+    "file": "images/breath-ronin-body.webp"
+  },
+  "duel-stage-bg": {
+    "type": "image",
+    "file": "images/duel-stage-bg.webp"
+  },
+  "duel-stage-foreground": {
+    "type": "image",
+    "file": "images/duel-stage-foreground.webp"
+  },
+  "final-opponent-motion": {
+    "type": "posterAnimation",
+    "poster": "images/final-opponent-src.webp",
+    "actions": [
+      {
+        "id": "cut-up",
+        "fps": 15.789473684210527,
+        "loop": false,
+        "offset": [
+          375.9289,
+          565.1548
+        ],
+        "duration": 0.95,
+        "atlas": "animations/final-opponent-motion/cut-up.json",
+        "image": "animations/final-opponent-motion/cut-up.webp",
+        "frames": 15
+      },
+      {
+        "id": "cut-down",
+        "fps": 15.789473684210527,
+        "loop": false,
+        "offset": [
+          375.9289,
+          565.1548
+        ],
+        "duration": 0.95,
+        "atlas": "animations/final-opponent-motion/cut-down.json",
+        "image": "animations/final-opponent-motion/cut-down.webp",
+        "frames": 15
+      },
+      {
+        "id": "cut-left",
+        "fps": 15.789473684210527,
+        "loop": false,
+        "offset": [
+          375.9289,
+          565.1548
+        ],
+        "duration": 0.95,
+        "atlas": "animations/final-opponent-motion/cut-left.json",
+        "image": "animations/final-opponent-motion/cut-left.webp",
+        "frames": 15
+      },
+      {
+        "id": "cut-right",
+        "fps": 15.789473684210527,
+        "loop": false,
+        "offset": [
+          375.6303,
+          564.7059
+        ],
+        "duration": 0.95,
+        "atlas": "animations/final-opponent-motion/cut-right.json",
+        "image": "animations/final-opponent-motion/cut-right.webp",
+        "frames": 15
+      },
+      {
+        "id": "stagger",
+        "fps": 16.666666666666668,
+        "loop": false,
+        "offset": [
+          375.6303,
+          564.7059
+        ],
+        "duration": 0.6,
+        "atlas": "animations/final-opponent-motion/stagger.json",
+        "image": "animations/final-opponent-motion/stagger.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "final-opponent-src": {
+    "type": "image",
+    "file": "images/final-opponent-src.webp"
+  },
+  "inkplay-armor": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-armor-armed.webp",
+    "actions": [
+      {
+        "id": "recoil",
+        "fps": 18.571428571428573,
+        "loop": false,
+        "offset": [
+          544.4604,
+          501.7266
+        ],
+        "duration": 0.7,
+        "atlas": "animations/inkplay-armor/recoil.json",
+        "image": "animations/inkplay-armor/recoil.webp",
+        "frames": 13
+      },
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-armor/raise.json",
+        "image": "animations/inkplay-armor/raise.webp",
+        "frames": 10
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-armor/lower.json",
+        "image": "animations/inkplay-armor/lower.webp",
+        "frames": 10
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          535.1589,
+          494.4743
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-armor/west.json",
+        "image": "animations/inkplay-armor/west.webp",
+        "frames": 10
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          533.8537,
+          493.2683
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-armor/east.json",
+        "image": "animations/inkplay-armor/east.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "inkplay-elder": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-elder-armed.webp",
+    "actions": [
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-elder/raise.json",
+        "image": "animations/inkplay-elder/raise.webp",
+        "frames": 10
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-elder/lower.json",
+        "image": "animations/inkplay-elder/lower.webp",
+        "frames": 10
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-elder/west.json",
+        "image": "animations/inkplay-elder/west.webp",
+        "frames": 10
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          398.1284,
+          356.7644
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-elder/east.json",
+        "image": "animations/inkplay-elder/east.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "inkplay-hero": {
+    "type": "posterAnimation",
+    "poster": "images/vow-hero-frontgrip.webp",
+    "actions": [
+      {
+        "id": "recoil",
+        "fps": 18.571428571428573,
+        "loop": false,
+        "offset": [
+          431.0179,
+          422.9865
+        ],
+        "duration": 0.7,
+        "atlas": "animations/inkplay-hero/recoil.json",
+        "image": "animations/inkplay-hero/recoil.webp",
+        "frames": 13
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          431.0179,
+          422.9865
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-hero/lower.json",
+        "image": "animations/inkplay-hero/lower.webp",
+        "frames": 10
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          431.0179,
+          422.9865
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-hero/west.json",
+        "image": "animations/inkplay-hero/west.webp",
+        "frames": 10
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          431.0179,
+          422.9865
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-hero/east.json",
+        "image": "animations/inkplay-hero/east.webp",
+        "frames": 10
+      },
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          407.6292,
+          740.05
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-hero/raise.json",
+        "image": "animations/inkplay-hero/raise.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "inkplay-ronin": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-ronin-armed.webp",
+    "actions": [
+      {
+        "id": "recoil",
+        "fps": 18.571428571428573,
+        "loop": false,
+        "offset": [
+          533.5916,
+          493.0262
+        ],
+        "duration": 0.7,
+        "atlas": "animations/inkplay-ronin/recoil.json",
+        "image": "animations/inkplay-ronin/recoil.webp",
+        "frames": 13
+      },
+      {
+        "id": "raise",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          536.4,
+          495.6211
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-ronin/raise.json",
+        "image": "animations/inkplay-ronin/raise.webp",
+        "frames": 10
+      },
+      {
+        "id": "lower",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          536.4,
+          495.6211
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-ronin/lower.json",
+        "image": "animations/inkplay-ronin/lower.webp",
+        "frames": 10
+      },
+      {
+        "id": "west",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          536.4,
+          495.6211
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-ronin/west.json",
+        "image": "animations/inkplay-ronin/west.webp",
+        "frames": 10
+      },
+      {
+        "id": "east",
+        "fps": 18.51851851851852,
+        "loop": false,
+        "offset": [
+          536.4,
+          495.6211
+        ],
+        "duration": 0.54,
+        "atlas": "animations/inkplay-ronin/east.json",
+        "image": "animations/inkplay-ronin/east.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "old-swordsman-motion": {
+    "type": "posterAnimation",
+    "poster": "images/old-swordsman-src.webp",
+    "actions": [
+      {
+        "id": "cut-up",
+        "fps": 16,
+        "loop": false,
+        "offset": [
+          364.878,
+          416.3902
+        ],
+        "duration": 0.75,
+        "atlas": "animations/old-swordsman-motion/cut-up.json",
+        "image": "animations/old-swordsman-motion/cut-up.webp",
+        "frames": 12
+      },
+      {
+        "id": "cut-down",
+        "fps": 16,
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75,
+        "atlas": "animations/old-swordsman-motion/cut-down.json",
+        "image": "animations/old-swordsman-motion/cut-down.webp",
+        "frames": 12
+      },
+      {
+        "id": "cut-left",
+        "fps": 16,
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75,
+        "atlas": "animations/old-swordsman-motion/cut-left.json",
+        "image": "animations/old-swordsman-motion/cut-left.webp",
+        "frames": 12
+      },
+      {
+        "id": "cut-right",
+        "fps": 16,
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.75,
+        "atlas": "animations/old-swordsman-motion/cut-right.json",
+        "image": "animations/old-swordsman-motion/cut-right.webp",
+        "frames": 12
+      },
+      {
+        "id": "stagger",
+        "fps": 16.666666666666668,
+        "loop": false,
+        "offset": [
+          367.2854,
+          417.9083
+        ],
+        "duration": 0.6,
+        "atlas": "animations/old-swordsman-motion/stagger.json",
+        "image": "animations/old-swordsman-motion/stagger.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "old-swordsman-src": {
+    "type": "image",
+    "file": "images/old-swordsman-src.webp"
+  },
+  "parry-clang": {
+    "type": "sfx",
+    "file": "audio/parry-clang.mp3"
+  },
+  "pixel-armor-acting": {
+    "type": "posterAnimation",
+    "poster": "images/pixel-facing-armor.webp",
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          214.3389,
+          189.0233
+        ],
+        "duration": 0.72,
+        "atlas": "animations/pixel-armor-acting/draw.json",
+        "image": "animations/pixel-armor-acting/draw.webp",
+        "frames": 14
+      },
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "loop": false,
+        "offset": [
+          214.3389,
+          189.0233
+        ],
+        "duration": 0.58,
+        "atlas": "animations/pixel-armor-acting/recoil.json",
+        "image": "animations/pixel-armor-acting/recoil.webp",
+        "frames": 12
+      }
+    ]
+  },
+  "pixel-elder-acting": {
+    "type": "posterAnimation",
+    "poster": "images/pixel-facing-elder.webp",
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          187.931,
+          227.5862
+        ],
+        "duration": 0.72,
+        "atlas": "animations/pixel-elder-acting/draw.json",
+        "image": "animations/pixel-elder-acting/draw.webp",
+        "frames": 14
+      },
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "loop": false,
+        "offset": [
+          188.1048,
+          227.7966
+        ],
+        "duration": 0.58,
+        "atlas": "animations/pixel-elder-acting/recoil.json",
+        "image": "animations/pixel-elder-acting/recoil.webp",
+        "frames": 12
+      }
+    ]
+  },
+  "pixel-facing-armor": {
+    "type": "image",
+    "file": "images/pixel-facing-armor.webp"
+  },
+  "pixel-facing-elder": {
+    "type": "image",
+    "file": "images/pixel-facing-elder.webp"
+  },
+  "pixel-facing-ronin": {
+    "type": "image",
+    "file": "images/pixel-facing-ronin.webp"
+  },
+  "pixel-hero-acting": {
+    "type": "posterAnimation",
+    "poster": "images/pixel-shoulder-hero.webp",
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          355.5041,
+          238.626
+        ],
+        "duration": 0.72,
+        "atlas": "animations/pixel-hero-acting/draw.json",
+        "image": "animations/pixel-hero-acting/draw.webp",
+        "frames": 14
+      },
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "loop": false,
+        "offset": [
+          355.7555,
+          238.7948
+        ],
+        "duration": 0.58,
+        "atlas": "animations/pixel-hero-acting/recoil.json",
+        "image": "animations/pixel-hero-acting/recoil.webp",
+        "frames": 12
+      }
+    ]
+  },
+  "pixel-marsh-dusk": {
+    "type": "image",
+    "file": "images/pixel-marsh-dusk.webp"
+  },
+  "pixel-ronin-acting": {
+    "type": "posterAnimation",
+    "poster": "images/pixel-facing-ronin.webp",
+    "actions": [
+      {
+        "id": "draw",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          207.1875,
+          173.875
+        ],
+        "duration": 0.72,
+        "atlas": "animations/pixel-ronin-acting/draw.json",
+        "image": "animations/pixel-ronin-acting/draw.webp",
+        "frames": 14
+      },
+      {
+        "id": "recoil",
+        "fps": 20.689655172413794,
+        "loop": false,
+        "offset": [
+          207.1875,
+          173.875
+        ],
+        "duration": 0.58,
+        "atlas": "animations/pixel-ronin-acting/recoil.json",
+        "image": "animations/pixel-ronin-acting/recoil.webp",
+        "frames": 12
+      }
+    ]
+  },
+  "pixel-shoulder-hero": {
+    "type": "image",
+    "file": "images/pixel-shoulder-hero.webp"
+  },
+  "player-motion": {
+    "type": "posterAnimation",
+    "poster": "images/player-samurai-src.webp",
+    "actions": [
+      {
+        "id": "guard-up",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "offset": [
+          379.8333,
+          428.4167
+        ],
+        "duration": 0.22,
+        "atlas": "animations/player-motion/guard-up.json",
+        "image": "animations/player-motion/guard-up.webp",
+        "frames": 4
+      },
+      {
+        "id": "guard-down",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "offset": [
+          379.8333,
+          428.4167
+        ],
+        "duration": 0.22,
+        "atlas": "animations/player-motion/guard-down.json",
+        "image": "animations/player-motion/guard-down.webp",
+        "frames": 4
+      },
+      {
+        "id": "guard-left",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "offset": [
+          379.8333,
+          428.4167
+        ],
+        "duration": 0.22,
+        "atlas": "animations/player-motion/guard-left.json",
+        "image": "animations/player-motion/guard-left.webp",
+        "frames": 4
+      },
+      {
+        "id": "guard-right",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "offset": [
+          379.8333,
+          428.4167
+        ],
+        "duration": 0.22,
+        "atlas": "animations/player-motion/guard-right.json",
+        "image": "animations/player-motion/guard-right.webp",
+        "frames": 4
+      },
+      {
+        "id": "draw",
+        "fps": 15.555555555555555,
+        "loop": false,
+        "offset": [
+          376.6423,
+          422.6277
+        ],
+        "duration": 0.45,
+        "atlas": "animations/player-motion/draw.json",
+        "image": "animations/player-motion/draw.webp",
+        "frames": 7
+      },
+      {
+        "id": "hit",
+        "fps": 17.142857142857142,
+        "loop": false,
+        "offset": [
+          377.0606,
+          424.1932
+        ],
+        "duration": 0.35,
+        "atlas": "animations/player-motion/hit.json",
+        "image": "animations/player-motion/hit.webp",
+        "frames": 6
+      }
+    ]
+  },
+  "player-samurai-src": {
+    "type": "image",
+    "file": "images/player-samurai-src.webp"
+  },
+  "ronin-motion": {
+    "type": "posterAnimation",
+    "poster": "images/ronin-src.webp",
+    "actions": [
+      {
+        "id": "cut-up",
+        "fps": 15.555555555555555,
+        "loop": false,
+        "offset": [
+          431.1556,
+          460.2222
+        ],
+        "duration": 0.9,
+        "atlas": "animations/ronin-motion/cut-up.json",
+        "image": "animations/ronin-motion/cut-up.webp",
+        "frames": 14
+      },
+      {
+        "id": "cut-down",
+        "fps": 15.555555555555555,
+        "loop": false,
+        "offset": [
+          430.6452,
+          457.2581
+        ],
+        "duration": 0.9,
+        "atlas": "animations/ronin-motion/cut-down.json",
+        "image": "animations/ronin-motion/cut-down.webp",
+        "frames": 14
+      },
+      {
+        "id": "cut-left",
+        "fps": 15.555555555555555,
+        "loop": false,
+        "offset": [
+          432.0255,
+          457.4388
+        ],
+        "duration": 0.9,
+        "atlas": "animations/ronin-motion/cut-left.json",
+        "image": "animations/ronin-motion/cut-left.webp",
+        "frames": 14
+      },
+      {
+        "id": "cut-right",
+        "fps": 15.555555555555555,
+        "loop": false,
+        "offset": [
+          432.0255,
+          457.4388
+        ],
+        "duration": 0.9,
+        "atlas": "animations/ronin-motion/cut-right.json",
+        "image": "animations/ronin-motion/cut-right.webp",
+        "frames": 14
+      },
+      {
+        "id": "stagger",
+        "fps": 16.666666666666668,
+        "loop": false,
+        "offset": [
+          430.6452,
+          457.2581
+        ],
+        "duration": 0.6,
+        "atlas": "animations/ronin-motion/stagger.json",
+        "image": "animations/ronin-motion/stagger.webp",
+        "frames": 10
+      }
+    ]
+  },
+  "ronin-src": {
+    "type": "image",
+    "file": "images/ronin-src.webp"
+  },
+  "scroll-armor-armed": {
+    "type": "image",
+    "file": "images/scroll-armor-armed.webp"
+  },
+  "scroll-armor-slash": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-armor-armed.webp",
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          672.7,
+          409.2
+        ],
+        "duration": 0.72,
+        "atlas": "animations/scroll-armor-slash/cleave.json",
+        "image": "animations/scroll-armor-slash/cleave.webp",
+        "frames": 14
+      }
+    ]
+  },
+  "scroll-elder-armed": {
+    "type": "image",
+    "file": "images/scroll-elder-armed.webp"
+  },
+  "scroll-hero-armed": {
+    "type": "image",
+    "file": "images/scroll-hero-armed.webp"
+  },
+  "scroll-hero-slash": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-hero-armed.webp",
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          664.5625,
+          401.1875
+        ],
+        "duration": 0.72,
+        "atlas": "animations/scroll-hero-slash/cleave.json",
+        "image": "animations/scroll-hero-slash/cleave.webp",
+        "frames": 14
+      }
+    ]
+  },
+  "scroll-ronin-armed": {
+    "type": "image",
+    "file": "images/scroll-ronin-armed.webp"
+  },
+  "scroll-ronin-slash": {
+    "type": "posterAnimation",
+    "poster": "images/scroll-ronin-armed.webp",
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          672.7,
+          409.2
+        ],
+        "duration": 0.72,
+        "atlas": "animations/scroll-ronin-slash/cleave.json",
+        "image": "animations/scroll-ronin-slash/cleave.webp",
+        "frames": 14
+      }
+    ]
+  },
+  "vow-armor-bind": {
+    "type": "image",
+    "file": "images/vow-armor-bind.webp"
+  },
+  "vow-armor-down": {
+    "type": "image",
+    "file": "images/vow-armor-down.webp"
+  },
+  "vow-armor-hurt": {
+    "type": "image",
+    "file": "images/vow-armor-hurt.webp"
+  },
+  "vow-armor-left": {
+    "type": "image",
+    "file": "images/vow-armor-left.webp"
+  },
+  "vow-armor-right": {
+    "type": "image",
+    "file": "images/vow-armor-right.webp"
+  },
+  "vow-armor-up": {
+    "type": "image",
+    "file": "images/vow-armor-up.webp"
+  },
+  "vow-elder-bind": {
+    "type": "image",
+    "file": "images/vow-elder-bind.webp"
+  },
+  "vow-elder-down": {
+    "type": "image",
+    "file": "images/vow-elder-down.webp"
+  },
+  "vow-elder-hurt": {
+    "type": "image",
+    "file": "images/vow-elder-hurt.webp"
+  },
+  "vow-elder-left": {
+    "type": "image",
+    "file": "images/vow-elder-left.webp"
+  },
+  "vow-elder-right": {
+    "type": "image",
+    "file": "images/vow-elder-right.webp"
+  },
+  "vow-elder-up": {
+    "type": "image",
+    "file": "images/vow-elder-up.webp"
+  },
+  "vow-hero-bind": {
+    "type": "image",
+    "file": "images/vow-hero-bind.webp"
+  },
+  "vow-hero-down": {
+    "type": "image",
+    "file": "images/vow-hero-down.webp"
+  },
+  "vow-hero-frontgrip": {
+    "type": "image",
+    "file": "images/vow-hero-frontgrip.webp"
+  },
+  "vow-hero-hurt": {
+    "type": "image",
+    "file": "images/vow-hero-hurt.webp"
+  },
+  "vow-hero-left": {
+    "type": "image",
+    "file": "images/vow-hero-left.webp"
+  },
+  "vow-hero-right": {
+    "type": "image",
+    "file": "images/vow-hero-right.webp"
+  },
+  "vow-hero-slash": {
+    "type": "posterAnimation",
+    "poster": "images/vow-hero-frontgrip.webp",
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "loop": false,
+        "offset": [
+          328.5875,
+          244.925
+        ],
+        "duration": 0.72,
+        "atlas": "animations/vow-hero-slash/cleave.json",
+        "image": "animations/vow-hero-slash/cleave.webp",
+        "frames": 14
+      }
+    ]
+  },
+  "vow-hero-up": {
+    "type": "image",
+    "file": "images/vow-hero-up.webp"
+  },
+  "vow-ronin-bind": {
+    "type": "image",
+    "file": "images/vow-ronin-bind.webp"
+  },
+  "vow-ronin-down": {
+    "type": "image",
+    "file": "images/vow-ronin-down.webp"
+  },
+  "vow-ronin-hurt": {
+    "type": "image",
+    "file": "images/vow-ronin-hurt.webp"
+  },
+  "vow-ronin-left": {
+    "type": "image",
+    "file": "images/vow-ronin-left.webp"
+  },
+  "vow-ronin-right": {
+    "type": "image",
+    "file": "images/vow-ronin-right.webp"
+  },
+  "vow-ronin-up": {
+    "type": "image",
+    "file": "images/vow-ronin-up.webp"
+  },
+  "wind-ambience": {
+    "type": "sfx",
+    "file": "audio/wind-ambience.mp3"
+  }
+}

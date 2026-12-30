@@ -1,0 +1,113 @@
+{
+  "frames": {
+    "guard-up_000": {
+      "frame": {
+        "x": 844,
+        "y": 2,
+        "w": 272,
+        "h": 408
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 344,
+        "y": 388,
+        "w": 272,
+        "h": 408
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-up_001": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 276,
+        "h": 710
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 340,
+        "y": 98,
+        "w": 276,
+        "h": 710
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-up_002": {
+      "frame": {
+        "x": 282,
+        "y": 2,
+        "w": 277,
+        "h": 708
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 338,
+        "y": 98,
+        "w": 277,
+        "h": 708
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    },
+    "guard-up_003": {
+      "frame": {
+        "x": 563,
+        "y": 2,
+        "w": 277,
+        "h": 708
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 340,
+        "y": 98,
+        "w": 277,
+        "h": 708
+      },
+      "sourceSize": {
+        "w": 960,
+        "h": 960
+      }
+    }
+  },
+  "animations": {
+    "guard-up": [
+      "guard-up_000",
+      "guard-up_001",
+      "guard-up_002",
+      "guard-up_003"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "guard-up.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1118,
+      "h": 714
+    },
+    "scale": "0.9056603774",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "guard-up",
+        "fps": 18.181818181818183,
+        "loop": false,
+        "frameCount": 4,
+        "duration": 0.21999999999999997
+      }
+    ]
+  }
+}
