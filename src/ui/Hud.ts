@@ -1,13 +1,13 @@
-import { UiScript } from '@seastar/liko';
+import {UiScript} from '@seastar/liko';
 import './Hud.css';
-const names=['斗笠浪人','白须剑客','玄甲客'], counts=['初 番','次 番','终 番'];
+const who=['斗笠浪人','白须剑客','玄甲客'], act=['初番','次番','终番'];
 export class HudUi extends UiScript{
- onMount(){this.on('pointerdown','[data-cmd]',(el,e)=>{e.stopPropagation();this.broadcast('intent',{cmd:el.dataset.cmd});});}
- onShow(){this.render();} onDataChange(){this.render();}
- private render(){ const get=<T>(k:string,d:T):T=>(this.stage.data.get(k) as T | undefined)??d; const mode=get<string>('mode','title'), n=get<number>('stageNo',0), title=mode==='title'||mode==='help';
- const show=(s:string,v:boolean)=>this.setClass(s,'ui-hidden',!v);show('.front',title);show('.frontFoot',title);show('.combat',!title);show('.curtain',!['title','duel'].includes(mode));
- const pips=(s:string,max:number,hp:number)=>{const el=this.$(s);const sig=`${max}:${hp}`;if(el.dataset.sig!==sig){el.dataset.sig=sig;el.innerHTML=Array.from({length:max},(_,i)=>`<i class="${i>=hp?'empty':''}"></i>`).join('');el.setAttribute('aria-label',`生命 ${hp} 格，共 ${max} 格`);}};
- pips('.life',5,get<number>('life',5));pips('.foeLife',n===0?3:4,get<number>('foeLife',3));this.setText('.foe',names[n]);this.setText('.actNo',counts[n]);this.setText('.notice',get<string>('notice',''));this.setText('.sound',get<boolean>('muted',false)?'声音 · 关':'声音 · 开');this.setText('.selected',({up:'上',down:'下',left:'左',right:'右'} as Record<string,string>)[get<string>('facing','up')]);
- if(['title','duel'].includes(mode))return;
- let k='',h='',p='',b='';if(mode==='help'){k='芒原手帖　／　读势';h='看势，听拍';p='看对手刀尖所指，按方向键选择架势。\n同向按 Z：等刀将落时招架，听到「铮」立刻按 X 返刀。\n反向按 X：刀脊刚亮时抢攻。出手太早会落空，一时不能再出招。';b='收起手帖';}else if(mode==='pause'){k='休　／　风止';h='暂 歇';p='对决已暂停，恢复后从原来的时刻继续。\n方向键选势　·　Z 同向招架　·　X 反向抢攻';b='返回对决';}else if(mode==='lost'){k=counts[n]+'　／　败北';h='再候一刀';p=get<string>('note','')+'\n本番重试，双方生命回满。';b='再战此人';}else if(mode==='ending'){k='终 幕　／　芒原三番';h='三番皆破';p=`风又起了。你收刀入鞘。\n本次旅程中，精准招架 ${get<number>('deflects',0)} 次。`;b='再入芒原';}else if(mode==='won'){k=counts[n]+'　／　胜负已分';h='此番取胜';p=n===0?'下一位是白须剑客。他会先骗你出手，再换一个方向。':'下一位是玄甲客。他快慢交替，一击削去两格生命。';b='迎战下一人';}this.setText('.kicker',k);this.setText('.heading',h);this.setText('.copy',p);this.setText('.sheetGo',b);}
+ onMount(){let last='',time=0;this.on('pointerdown','[data-cmd]',(el,e)=>{e.stopPropagation();last=el.dataset.cmd||'';time=performance.now();this.broadcast('intent',{cmd:last});});this.on('click','[data-cmd]',(el,e)=>{e.stopPropagation();const c=el.dataset.cmd||'';if(c===last&&performance.now()-time<900)return;this.broadcast('intent',{cmd:c});});}
+ onShow(){this.paint();}onDataChange(){this.paint();}
+ private paint(){const val=<T>(k:string,d:T)=>(this.stage.data.get(k) as T|undefined)??d;const m=val<string>('mode','title'),n=val<number>('stageNo',0),tr=val<number>('lesson',0),wanted=val<string>('wanted',''),f=val<string>('facing','up');const show=(s:string,v:boolean)=>this.setClass(s,'ui-hidden',!v);const live=m==='duel'||m==='train';show('.title-area',m==='title');show('.landing',m==='title');show('.fight-ui',m!=='title');show('.shade',!live&&m!=='title');
+ this.setText('.audio-btn',val('muted',false)?'声音 · 关':'声音 · 开');this.setText('.foe',who[n]);this.setText('.scene-tag',tr>0?'道场 · 无伤练习':`${act[n]}　／　芒原`);
+ const pips=(s:string,h:number,mx:number)=>{const el=this.$(s),sig=h+'/'+mx;if(el.dataset.sig===sig)return;el.dataset.sig=sig;el.setAttribute('aria-label',sig+' 格');el.innerHTML=Array.from({length:mx},(_,i)=>`<i class="${i>=h?'off':''}"></i>`).join('');};pips('.life',val('life',5),5);pips('.foeLife',val('foeLife',3),n===0?3:4);
+ this.setText('.label',tr>0?`无伤练习　${Math.min(tr,3)} / 3`:'此刻');this.setText('.cue',val('cue',''));this.setText('.tip',val('tip',''));
+ for(const b of this.$$<HTMLButtonElement>('.toolbar [data-cmd]')){const c=b.dataset.cmd;b.classList.toggle('chosen',c===f);b.classList.toggle('nextkey',live&&!!wanted&&wanted===c);}
+ if(live||m==='title')return;let k='',h='',p='',button='';if(m==='graduated'){k='稽古完了　／　实战准备';h='你接下了这一刀';p='同向招架，听见碰撞再拔刀。下一场对手不会停下来等你。';button='进入第一场';}else if(m==='pause'){k='芒原　／　暂停';h='歇一拍';p='对决时间已停。可以继续，也可以重新练习，再回到当前对手。';button='继续';}else if(m==='lost'){k=act[n]+'　／　败北';h='再候一刀';p=val('note','')+'\n本场重试，双方生命回满。';button='重试本场';}else if(m==='won'){k=act[n]+'　／　胜负已分';h='此番取胜';p=n===0?'白须剑客喜欢虚晃。等刀真的亮了，再决定是否出手。':'玄甲客快慢交错，击中一次会削去两格生命。';button='迎战下一人';}else{k='终幕　／　芒原三番';h='三番皆破';p='风又起了，刀已归鞘。';button='重新对决';}this.setText('.cap',k);this.setText('.heading',h);this.setText('.copy',p);this.setText('.next',button);show('.back',['pause','lost','graduated'].includes(m));}
 }

@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/92ee9403a649dbc421f84f9cc60284a6ef7e596464b8f968eb195b2c4e53f00f.webp",
+  "meta": {
+    "width": 1920,
+    "height": 1088,
+    "tileable": "none"
+  },
+  "type": "image",
+  "source": {
+    "taskId": "be9c2283-82d2-51b2-aa59-735f6b81c25c",
+    "outputId": "pixel-marsh-dusk"
+  },
+  "version": 1,
+  "description": "空旷秋日芒草原的像素版画，摄影机在人眼高度沿小径向前看，消失点约在画面横向60%、纵向47%。银灰天空、奶白夕阳在右上，层叠靛灰远山，中景田野用扁平阶梯色块。两侧有逆光银色草穗，中央地面和前方目标区清空，不要人物和兵器。大片画面留白，不要深色前景遮住对手脚下的地面。",
+  "displayName": "pixel-marsh-dusk"
+}
