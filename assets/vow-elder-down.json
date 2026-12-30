@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/b76560de2d3ac9dba48ce119ae21636a472ae967eaf7ba9dbf03f85cce279a2c.webp",
+  "meta": {
+    "width": 365,
+    "height": 560
+  },
+  "type": "image",
+  "source": {
+    "taskId": "60928156-4c36-5607-ad16-ce361324b9c3",
+    "outputId": "vow-elder-down"
+  },
+  "version": 1,
+  "description": "只要一把刀。保持参考图中双手和向下刀身的连接，删除任何朝上的刀身，只有向下的那一段银色刃，刀尖靠左脚外侧且低于膝盖。 全身完整，同一画面只有一条连续的刀刃和一个刀柄，背后没有道具、没有鞘。\n【参考图用途】\n第1张：用本图单个持刀角色的轮廓和刀柄连接作为直接参考。",
+  "displayName": "vow-elder-down"
+}

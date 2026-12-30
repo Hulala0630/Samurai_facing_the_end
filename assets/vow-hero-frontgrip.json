@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/1712389ffb7a08fceb5695e75501f145ffeadeed6b1badc4823d89d238fc0019.webp",
+  "meta": {
+    "width": 597,
+    "height": 510
+  },
+  "type": "image",
+  "source": {
+    "taskId": "e970061c-2745-500c-a5e9-d6bb36218229",
+    "outputId": "vow-hero-frontgrip"
+  },
+  "version": 1,
+  "description": "单个白衣马尾剑客，从头顶画到腰的半身。摄影机在他右后侧方；画面左侧是背和右肩，脸的右侧轮廓朝向画面右方。背部整片白色衣料完整无遮挡。他的两个前臂从肩袖向画面右边、也就是朝敌人的方向伸出去；双手和一个深色刀柄位于胸口前方，在人物身体轮廓右侧的空白处，不能被背部遮住，两手紧邻握着同一刀柄，刀尖向画面右上斜伸。双手、护手和刀身全部在躯干右边，绝不放在腰后或背后，刀不横穿背部。姿态放松，肩肘自然，视角能看清肩袖到手腕的连线。无地面、场景或地影。\n【参考图用途】\n第1张：只参考白羽织、马尾和人物身份；原图手臂与身体姿态不要继承。",
+  "displayName": "vow-hero-frontgrip"
+}

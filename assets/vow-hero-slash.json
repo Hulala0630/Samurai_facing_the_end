@@ -1,0 +1,28 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/1712389ffb7a08fceb5695e75501f145ffeadeed6b1badc4823d89d238fc0019.webp",
+  "meta": {
+    "width": 597,
+    "facing": "up",
+    "height": 510,
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/b6decd99-8d91-555e-aca2-78a906c13662/e77a7046cd189a08c5f21a505ddb25a0a5b955bfd27a4df87d0a8f7a2351cefa/1425aa9ed32b866895fc6e6f60b27689092c904dd5f332546d9c9f2c1ef3bff2.json",
+        "loop": false,
+        "offset": [
+          328.5875,
+          244.925
+        ],
+        "duration": 0.72
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "b6decd99-8d91-555e-aca2-78a906c13662"
+  },
+  "version": 1,
+  "description": "vow-hero-slash",
+  "displayName": "vow-hero-slash"
+}

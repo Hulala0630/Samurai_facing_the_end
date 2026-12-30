@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/456f2d00c758e7c05d4eb0e7593db4695c3a28a04d62a3f0f03540d9fbdcc697.webp",
+  "meta": {
+    "width": 640,
+    "height": 515
+  },
+  "type": "image",
+  "source": {
+    "taskId": "8a508be4-aa01-52c3-a3dc-28e9842fd2cb",
+    "outputId": "vow-ronin-right"
+  },
+  "version": 1,
+  "description": "正面略侧、面朝镜头。保留原画姿态尺度，两脚站稳，完整全身可见。刀尖明确指向屏幕右边，横向轮廓，刀尖和双手高度大致一致。在一个完整不裁断的角色素材中画出躯干、连着衣袖的手、闭拢的手指、刀柄、护手、连续刀身和刀尖；不是空手指方向，也不是多把刀。不可把剑穿过后背或藏到身后。无刀光、地影、地面、文字、背景。\n【参考图用途】\n第1张：同一角色、身份、衣饰、脸、持刀手以及机位。只修改姿态和刀相对画面的方向。",
+  "displayName": "vow-ronin-right"
+}

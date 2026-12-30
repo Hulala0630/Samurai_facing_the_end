@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/4e195229c5486d88823be850afe27e9cf624e827f0c56c73945b4f3aee7a23ca.webp",
+  "meta": {
+    "width": 640,
+    "height": 510
+  },
+  "type": "image",
+  "source": {
+    "taskId": "5a0372ca-3e1c-5a9d-a7f9-e11a6f64eda9",
+    "outputId": "vow-armor-left"
+  },
+  "version": 1,
+  "description": "请将武士及其握刀动作通体水平镜像为刀尖伸向屏幕左边，刀身完全水平。保留黑色具足和头盔。手指弯曲握住刀柄，非掌击。 全身完整，同一画面只有一条连续的刀刃和一个刀柄，背后没有道具、没有鞘。\n【参考图用途】\n第1张：用本图单个持刀角色的轮廓和刀柄连接作为直接参考。",
+  "displayName": "vow-armor-left"
+}

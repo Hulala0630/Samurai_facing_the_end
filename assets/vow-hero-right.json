@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/7f4e71167d3b7315ef38b4d8b6ad995f44c712ce5b5b860e7cb9214cff892033.webp",
+  "meta": {
+    "width": 640,
+    "height": 462
+  },
+  "type": "image",
+  "source": {
+    "taskId": "3d0f167b-3c6a-5141-acf7-8978d4b7ade0",
+    "outputId": "vow-hero-right"
+  },
+  "version": 1,
+  "description": "近景白羽织角色，右后侧视角，面向画面右边，半身裁到腰；肩和完整背部位于左侧，两前臂始终朝画面右方伸在胸前，双手始终在躯干右侧空白处。刀尖明确指向屏幕右边，横向轮廓，刀尖和双手高度大致一致。在一个完整不裁断的角色素材中画出躯干、连着衣袖的手、闭拢的手指、刀柄、护手、连续刀身和刀尖；不是空手指方向，也不是多把刀。不可把剑穿过后背或藏到身后。无刀光、地影、地面、文字、背景。\n【参考图用途】\n第1张：同一角色、身份、衣饰、脸、持刀手以及机位。只修改姿态和刀相对画面的方向。",
+  "displayName": "vow-hero-right"
+}
