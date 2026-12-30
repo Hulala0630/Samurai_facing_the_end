@@ -1,9 +1,11 @@
 import {UiScript} from '@seastar/liko';
 import './Hud.css';
+import './Scroll.css';
+import {inkLetters} from './InkLetters';
 const who=['斗笠浪人','白须剑客','玄甲客'], act=['初番','次番','终番'];
 export class HudUi extends UiScript{
  onMount(){let last='',time=0;this.on('pointerdown','[data-cmd]',(el,e)=>{e.stopPropagation();last=el.dataset.cmd||'';time=performance.now();this.broadcast('intent',{cmd:last});});this.on('click','[data-cmd]',(el,e)=>{e.stopPropagation();const c=el.dataset.cmd||'';if(c===last&&performance.now()-time<900)return;this.broadcast('intent',{cmd:c});});}
- onShow(){this.paint();}onDataChange(){this.paint();}
+ onShow(){for(const el of this.$$('.title-area,.scorecard,.scene-tag,.coach,.rail,.folio'))el.classList.add('scroll');this.paint();inkLetters(this.root);}onDataChange(){this.paint();inkLetters(this.root);}
  private paint(){const val=<T>(k:string,d:T)=>(this.stage.data.get(k) as T|undefined)??d;const m=val<string>('mode','title'),n=val<number>('stageNo',0),tr=val<number>('lesson',0),wanted=val<string>('wanted',''),f=val<string>('facing','up');const show=(s:string,v:boolean)=>this.setClass(s,'ui-hidden',!v);const live=m==='duel'||m==='train';show('.title-area',m==='title');show('.landing',m==='title');show('.fight-ui',m!=='title');show('.shade',!live&&m!=='title');
  this.setText('.audio-btn',val('muted',false)?'声音 · 关':'声音 · 开');this.setText('.foe',who[n]);this.setText('.scene-tag',tr>0?'道场 · 无伤练习':`${act[n]}　／　芒原`);
  const pips=(s:string,h:number,mx:number)=>{const el=this.$(s),sig=h+'/'+mx;if(el.dataset.sig===sig)return;el.dataset.sig=sig;el.setAttribute('aria-label',sig+' 格');el.innerHTML=Array.from({length:mx},(_,i)=>`<i class="${i>=h?'off':''}"></i>`).join('');};pips('.life',val('life',5),5);pips('.foeLife',val('foeLife',3),n===0?3:4);

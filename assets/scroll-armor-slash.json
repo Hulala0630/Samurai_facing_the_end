@@ -1,0 +1,28 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/fc3416ffafd3a3dc0d7e2825b88fea84da16e9ff14aa273fd856ab249fff5777.webp",
+  "meta": {
+    "width": 640,
+    "facing": "down",
+    "height": 596,
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/606d6410-15ad-548a-a210-2f1c1e4cd0b3/4367d6c634ad3777457ba118867eabd25f298d7dbd02570a06a63da62e238ba7/51dc5620b54e2101fa16153df69c2e5abde1b9f13088f011b6c73026b904aaf5.json",
+        "loop": false,
+        "offset": [
+          672.7,
+          409.2
+        ],
+        "duration": 0.72
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "606d6410-15ad-548a-a210-2f1c1e4cd0b3"
+  },
+  "version": 1,
+  "description": "scroll-armor-slash",
+  "displayName": "scroll-armor-slash"
+}

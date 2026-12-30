@@ -1,0 +1,28 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/d3fdb256cc9940622e3bc269fda9ad017aee65e62673d952e2613da025220e98.webp",
+  "meta": {
+    "width": 640,
+    "facing": "down",
+    "height": 596,
+    "actions": [
+      {
+        "id": "cleave",
+        "fps": 19.444444444444446,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/f7329521-0312-5b08-a63c-fdac211b5b61/9894d98e704a70f5aa46975e71f2d7f9e48327da0974e5717eb63a604d514451/12788907145be9d274fecace86d640dfff10ddfc0929277ad22e4cb2f91bc73e.json",
+        "loop": false,
+        "offset": [
+          672.7,
+          409.2
+        ],
+        "duration": 0.72
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "f7329521-0312-5b08-a63c-fdac211b5b61"
+  },
+  "version": 1,
+  "description": "scroll-ronin-slash",
+  "displayName": "scroll-ronin-slash"
+}
