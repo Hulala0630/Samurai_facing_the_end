@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/9b71e7a1d9695f8029ee70143752e1473cbb3e1fe6c773f5edfdaee704ffa2d6.webp",
+  "meta": {
+    "width": 377,
+    "height": 550
+  },
+  "type": "image",
+  "source": {
+    "taskId": "3f368a8d-5a18-55bd-aaf6-b9d14d698618",
+    "outputId": "breath-hero-body"
+  },
+  "version": 1,
+  "description": "主角白羽织与马尾，右后方越肩的背面，露少许右侧脸，头到腰构图，躯干朝画面右前方，与原作同机位。这是供二维游戏骨骼动画用的躯干底稿，不是最终角色合成。请绘制完整连续的衣装主体、肩部和头发，腰封和衣襟自然可见。双臂与手不在这张底稿，它们由动画师另外绘制。轮廓贴合衣装身体两侧；两侧袖子收在躯干后面，不要有展开的宽袖，禁止抱臂与手、拳、掌出现在胸前，禁止刀剑等道具。保留头发、帽形、人物身份、衣料、衣纹和细节。只画单个身体底稿，透明底无地面与阴影，不画骨架和标记。\n【参考图用途】\n第1张：保留同一服装身份、侧别与镜头，前景的两臂与兵器将另行实时绘制；只要干净身体。",
+  "displayName": "breath-hero-body"
+}

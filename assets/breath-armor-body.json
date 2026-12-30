@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/71cd2f29595f0a032181c367a78a91b3bc7b6c1ebaa7b46be81927c80a45bfb6.webp",
+  "meta": {
+    "width": 383,
+    "height": 650
+  },
+  "type": "image",
+  "source": {
+    "taskId": "6be3f1d0-ced2-5b41-ac25-b144851985d8",
+    "outputId": "breath-armor-body"
+  },
+  "version": 1,
+  "description": "对手正面略侧身、完整头到脚，保持原画脚位及原本服装。这是供二维游戏骨骼动画用的躯干底稿，不是最终角色合成。请绘制完整连续的衣装主体、肩部和头发，腰封和衣襟自然可见。双臂与手不在这张底稿，它们由动画师另外绘制。轮廓贴合衣装身体两侧；两侧袖子收在躯干后面，不要有展开的宽袖，禁止抱臂与手、拳、掌出现在胸前，禁止刀剑等道具。保留头发、帽形、人物身份、衣料、衣纹和细节。只画单个身体底稿，透明底无地面与阴影，不画骨架和标记。\n【参考图用途】\n第1张：保留同一服装身份、侧别与镜头，前景的两臂与兵器将另行实时绘制；只要干净身体。",
+  "displayName": "breath-armor-body"
+}
