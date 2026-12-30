@@ -1,0 +1,14 @@
+/* 仅保留布局结构占位，色板、字号与控件外观按本作题材自由定义。
+ * HTML UI 使用逻辑舞台 px 或 %，禁 position: fixed 与 vw/vh；间距可用 margin 替代 gap 兼容低版本 WebView。 */
+.hud-root {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 32px;
+}
+
+.hud-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

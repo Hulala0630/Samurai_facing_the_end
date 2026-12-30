@@ -1,0 +1,17 @@
+{
+  "profileId": "doubao-workbench",
+  "templateId": "liko",
+  "uiContainer": "html",
+  "workspaceTopology": "standalone-single-root",
+  "skillMountDir": ".agents/skills",
+  "viewport": {
+    "width": 1920,
+    "height": 1088,
+    "safeTopNavPx": 0,
+    "orientation": "landscape"
+  },
+  "networkBridge": "browser-fetch",
+  "hostIntegration": {
+    "gameSubdir": "game"
+  }
+}

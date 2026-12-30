@@ -1,0 +1,13 @@
+{
+  "id": "game-scene",
+  "type": "Scene",
+  "desc": "主场景，宽高与 config.app 一致",
+  "props": {
+    "label": "game",
+    "width": 1920,
+    "height": 1088
+  },
+  "scripts": [{ "id": "game-root", "script": "scripts/Game.ts" }],
+  "templates": [],
+  "children": []
+}
