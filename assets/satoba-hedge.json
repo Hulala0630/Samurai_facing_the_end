@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/d681fe4b5f1efd375a3caee72401658309e6450ce7581f1d40bc64ff85d940b8.webp",
+  "meta": {
+    "width": 440,
+    "height": 152
+  },
+  "type": "image",
+  "source": {
+    "taskId": "bf6c456e-6e87-5f60-af67-756c5ce4846e",
+    "outputId": "satoba-hedge"
+  },
+  "version": 1,
+  "description": "独立狭长的小簇前景植物，浓绿蕨类、芒穗、黄叶夹深绿莓灌丛与小石，枝叶前后错落，斜俯视，不含花盆和地台。独立完整单体，不要文字、人物、占满的背景或地面投影。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。",
+  "displayName": "satoba-hedge"
+}

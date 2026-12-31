@@ -1,7 +1,7 @@
 {
-  "scope": "桌面病势计时、阅读暂停、NPC 格挡反击、无前置招架的主动命中、双生命精力条。规则测试覆盖全部三位对手，不代表真人三场通关。",
-  "sourceHash": "3837386147fe5d8506c388f7dd7f55de51ba195ffb835b23750a9426f39d8cab",
-  "previewSha256": "afac6a430db6e417577380a0fc93ef4e780fbe88d27615fe6c2b7e3adcae7141",
+  "scope": "桌面驿道实测：人物步行、渡口纸框与名签、对话选择、越肩切磋及返回原位。未做手机专项或逐场通关。",
+  "sourceHash": "b82f3c886ba679cd690f780e0920d55ad76963b540407a7300180b84b1701538",
+  "previewSha256": "ef7d358776eaf879e6906ca557dcab043bf6317d64078ed938391548378418f8",
   "viewport": [
     1280,
     720
@@ -14,32 +14,27 @@
       "detail": "game,hud"
     },
     {
-      "name": "sickness-map",
-      "ok": true,
-      "detail": "{\"start\":59.834998000000006,\"after\":59.16633133333294}"
-    },
-    {
-      "name": "reader-pauses",
+      "name": "new-map",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "real-block",
+      "name": "portrait-walk",
       "ok": true,
-      "detail": "{\"player\":68,\"npc\":85}"
+      "detail": ""
     },
     {
-      "name": "counter-cost",
+      "name": "speech-layout",
       "ok": true,
-      "detail": "{\"hp\":37.46416466666602,\"edge\":21.532357674624297,\"npc\":64.475}"
+      "detail": "{\"bubble\":[299.7427062988281,189.9264678955078,410.4270324707031,88.67646789550781],\"options\":[977.6093139648438,508.23529052734375,264.79168701171875,157.5]}"
     },
     {
-      "name": "free-strike",
+      "name": "choices",
       "ok": true,
-      "detail": "{\"damage\":21.597095979421816}"
+      "detail": ""
     },
     {
-      "name": "meters",
+      "name": "duel-return",
       "ok": true,
       "detail": ""
     }

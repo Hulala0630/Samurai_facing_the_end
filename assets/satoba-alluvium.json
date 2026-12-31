@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/e666459cfc6da665e77cf107c8755b67cff654a608a8e132c1250add0c6f8455.webp",
+  "meta": {
+    "width": 1920,
+    "height": 1152,
+    "tileable": "none"
+  },
+  "type": "image",
+  "source": {
+    "taskId": "0aca7c9b-6d3b-5c0a-abc3-5a1be1b45be7",
+    "outputId": "satoba-alluvium"
+  },
+  "version": 1,
+  "description": "日式河谷驿镇的可行走地表，画面全部为俯视地面，无地平线。石板和泥土混铺的旧驿道广场占画面中部宽横带，地面有不规则卵石与长条踏石，南北边缘过渡到苔绿草地、碎石、蕨丛与野花。层层细小像素与暖阳中丰富亮暗变化，视觉阅读干净，中央给人物，边缘的浅台地以软草坡收束。没有任何建筑、独立树木、河道、人或界面。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。",
+  "displayName": "satoba-alluvium"
+}

@@ -1055,5 +1055,106 @@
         "frames": 9
       }
     ]
+  },
+  "satoba-alluvium": {
+    "type": "image",
+    "file": "images/satoba-alluvium.webp"
+  },
+  "satoba-dockhouse": {
+    "type": "image",
+    "file": "images/satoba-dockhouse.webp"
+  },
+  "satoba-elder": {
+    "type": "image",
+    "file": "images/satoba-elder.webp"
+  },
+  "satoba-ferry": {
+    "type": "image",
+    "file": "images/satoba-ferry.webp"
+  },
+  "satoba-hedge": {
+    "type": "image",
+    "file": "images/satoba-hedge.webp"
+  },
+  "satoba-tea-house": {
+    "type": "image",
+    "file": "images/satoba-tea-house.webp"
+  },
+  "satoba-traveler-back": {
+    "type": "image",
+    "file": "images/satoba-traveler-back.webp"
+  },
+  "satoba-traveler-front": {
+    "type": "image",
+    "file": "images/satoba-traveler-front.webp"
+  },
+  "satoba-traveler-side": {
+    "type": "image",
+    "file": "images/satoba-traveler-side.webp"
+  },
+  "satoba-warden": {
+    "type": "image",
+    "file": "images/satoba-warden.webp"
+  },
+  "satoba-watchpost": {
+    "type": "image",
+    "file": "images/satoba-watchpost.webp"
+  },
+  "satoba-step-front": {
+    "type": "posterAnimation",
+    "poster": "images/satoba-traveler-front.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          92.3782,
+          87.681
+        ],
+        "duration": 0.75,
+        "atlas": "animations/satoba-step-front/walk.json",
+        "image": "animations/satoba-step-front/walk.webp",
+        "frames": 9
+      }
+    ]
+  },
+  "satoba-step-back": {
+    "type": "posterAnimation",
+    "poster": "images/satoba-traveler-back.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          85.8633,
+          89.8201
+        ],
+        "duration": 0.75,
+        "atlas": "animations/satoba-step-back/walk.json",
+        "image": "animations/satoba-step-back/walk.webp",
+        "frames": 9
+      }
+    ]
+  },
+  "satoba-step-side": {
+    "type": "posterAnimation",
+    "poster": "images/satoba-traveler-side.webp",
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "loop": true,
+        "offset": [
+          125.125,
+          89.8333
+        ],
+        "duration": 0.75,
+        "atlas": "animations/satoba-step-side/walk.json",
+        "image": "animations/satoba-step-side/walk.webp",
+        "frames": 9
+      }
+    ]
   }
 }

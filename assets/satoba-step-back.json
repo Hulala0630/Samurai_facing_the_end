@@ -1,0 +1,28 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/267da9917ca5c4b925a91c7911b04ec1410668497bdc69557717bfe9b396796f.webp",
+  "meta": {
+    "width": 158,
+    "facing": "up",
+    "height": 280,
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12,
+        "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/asset-media/f0be1f8d-47a4-5f43-accc-3f3a0e788a62/482e4d7cc1fb3c542aeaaa2f518102774e313f42a51f62c4a883018feefc08bf/99c8bdedf7ff37eeb7f6dc7a6850b40b70731dd624d02a2259b72b84be21c040.json",
+        "loop": true,
+        "offset": [
+          85.8633,
+          89.8201
+        ],
+        "duration": 0.75
+      }
+    ]
+  },
+  "type": "posterAnimation",
+  "source": {
+    "taskId": "f0be1f8d-47a4-5f43-accc-3f3a0e788a62"
+  },
+  "version": 1,
+  "description": "satoba-step-back",
+  "displayName": "satoba-step-back"
+}

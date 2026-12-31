@@ -32,6 +32,6 @@ export const config = defineGameConfig({
   /** 跨脚本或界面共享事件名时，可将常量独立出来以避免循环引用。 */
   events: {},
   /** 仅放扁平、可序列化的薄响应式状态（phase / score / hp / paused / muted 等），禁放实体坐标或对象池 */
-  data: { mode: 'title', stageNo: 0, storyPage: 'road', nearby: -1, walked: false, speakerNo: 0, replyNo: 0, seenMask: 0, bondMask: 0, winMask: 0, memoryLine: '', endingNo: 0, life: 60, foeLife: 86, stamina: 100, foeStamina: 100, duelSignal: '', facing: 'up', notice: '', muted: false, note: '', exchanges: 0, deflects: 0, lesson: 0, cue: '', tip: '', wanted: '', phase: 'idle' },
+  data: { mode: 'title', stageNo: 0, storyPage: 'road', nearby: -1, talkAnchor: '960,490', walked: false, speakerNo: 0, replyNo: 0, seenMask: 0, bondMask: 0, winMask: 0, memoryLine: '', endingNo: 0, life: 60, foeLife: 86, stamina: 100, foeStamina: 100, duelSignal: '', facing: 'up', notice: '', muted: false, note: '', exchanges: 0, deflects: 0, lesson: 0, cue: '', tip: '', wanted: '', phase: 'idle' },
   dataSchema: {},
 });

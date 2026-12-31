@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/e485db87d28524327992c79d04341e9e69b81b9e36dc62d152d2cd1bb79e379d.webp",
+  "meta": {
+    "width": 496,
+    "height": 370
+  },
+  "type": "image",
+  "source": {
+    "taskId": "b71d96b4-41a1-5e22-afb3-ba16cba3cae9",
+    "outputId": "satoba-dockhouse"
+  },
+  "version": 1,
+  "description": "完整矮小日本河港舟屋与相连的木平台，苔屋顶与晾晒的渔网、竹筐、两捆麻绳、檐下旧布帘。不要河水，船本身不在图中。独立完整单体，不要文字、人物、占满的背景或地面投影。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。",
+  "displayName": "satoba-dockhouse"
+}

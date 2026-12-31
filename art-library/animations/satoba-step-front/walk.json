@@ -1,0 +1,218 @@
+{
+  "frames": {
+    "walk_000": {
+      "frame": {
+        "x": 1617,
+        "y": 2,
+        "w": 365,
+        "h": 715
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 236,
+        "y": 224,
+        "w": 365,
+        "h": 715
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_001": {
+      "frame": {
+        "x": 2716,
+        "y": 2,
+        "w": 378,
+        "h": 712
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 222,
+        "y": 224,
+        "w": 378,
+        "h": 712
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_002": {
+      "frame": {
+        "x": 834,
+        "y": 2,
+        "w": 396,
+        "h": 726
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 224,
+        "y": 230,
+        "w": 396,
+        "h": 726
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_003": {
+      "frame": {
+        "x": 1986,
+        "y": 2,
+        "w": 360,
+        "h": 714
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 246,
+        "y": 238,
+        "w": 360,
+        "h": 714
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_004": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 422,
+        "h": 747
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 190,
+        "y": 235,
+        "w": 422,
+        "h": 747
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_005": {
+      "frame": {
+        "x": 3098,
+        "y": 2,
+        "w": 380,
+        "h": 702
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 232,
+        "y": 234,
+        "w": 380,
+        "h": 702
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_006": {
+      "frame": {
+        "x": 1234,
+        "y": 2,
+        "w": 379,
+        "h": 716
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 210,
+        "y": 224,
+        "w": 379,
+        "h": 716
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_007": {
+      "frame": {
+        "x": 428,
+        "y": 2,
+        "w": 402,
+        "h": 739
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 210,
+        "y": 231,
+        "w": 402,
+        "h": 739
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    },
+    "walk_008": {
+      "frame": {
+        "x": 2350,
+        "y": 2,
+        "w": 362,
+        "h": 714
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 236,
+        "y": 224,
+        "w": 362,
+        "h": 714
+      },
+      "sourceSize": {
+        "w": 834,
+        "h": 1112
+      }
+    }
+  },
+  "animations": {
+    "walk": [
+      "walk_000",
+      "walk_001",
+      "walk_002",
+      "walk_003",
+      "walk_004",
+      "walk_005",
+      "walk_006",
+      "walk_007",
+      "walk_008"
+    ]
+  },
+  "meta": {
+    "app": "liko-poster-animation-gen",
+    "version": "1.0",
+    "image": "walk.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3480,
+      "h": 751
+    },
+    "scale": "2.554715919",
+    "atlasScale": 1.0,
+    "actions": [
+      {
+        "id": "walk",
+        "fps": 12.0,
+        "loop": true,
+        "frameCount": 9,
+        "duration": 0.75
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/fed7ed64f18da2d18abac44fee3f16c58095e6a167b5dbff6bf87f5756c43b25.webp",
+  "meta": {
+    "width": 177,
+    "facing": "down",
+    "height": 280
+  },
+  "type": "image",
+  "source": {
+    "taskId": "9cb02ba6-5c62-5155-a245-13d74f09b274",
+    "outputId": "satoba-ferry"
+  },
+  "version": 1,
+  "description": "完整独立角色，一位，按地图显示的2.5头身比例手工块面造型；头约占全高四成、短腿，约24x32逻辑像素。阶梯外边、像素簇绢布阴影，大头但不画动漫大眼或立绘五官。全身含脚，不带底座与影子。斗笠浪人，近圆形蜂蜜色大笠帽遮住额头，青绿短褂、斜跨草绳和草鞋，肩松垮，脸朝右下。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。\n第5张：仅保持原角色辨识物，不沿用身材画法。",
+  "displayName": "satoba-ferry"
+}

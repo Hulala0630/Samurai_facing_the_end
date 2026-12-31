@@ -1,0 +1,15 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/d70813deecede149df5d69d8239f1d4226287817b83a9ebed7c9879d5ddc8894.webp",
+  "meta": {
+    "width": 525,
+    "height": 428
+  },
+  "type": "image",
+  "source": {
+    "taskId": "c7dc2cb1-6ec8-52d2-a4d8-7dc6b560d79d",
+    "outputId": "satoba-watchpost"
+  },
+  "version": 1,
+  "description": "古日本关隘整体，同一组合内的双柱瓦顶关门、相连一侧的土石矮墙和小型木守番所；门后透空，门柱挂小暖橙纸灯。砖石基础真实厚度，暗蓝屋脊，晚光映木材。独立完整单体，不要文字、人物、占满的背景或地面投影。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。",
+  "displayName": "satoba-watchpost"
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e8a9503ee082ca1e3be3470e7c1f2bdd/assets/4fffe563496864401884499c22619d5620e7184e873d167d1bc62a9962ee871d.webp",
+  "meta": {
+    "width": 143,
+    "facing": "down",
+    "height": 280
+  },
+  "type": "image",
+  "source": {
+    "taskId": "2ab22bd3-8df9-52c0-a1fa-b4bc73319165",
+    "outputId": "satoba-traveler-front"
+  },
+  "version": 1,
+  "description": "完整独立角色，一位，按地图显示的2.5头身比例手工块面造型；头约占全高四成、短腿，约24x32逻辑像素。阶梯外边、像素簇绢布阴影，大头但不画动漫大眼或立绘五官。全身含脚，不带底座与影子。病中无名武士，面向镜头微偏左，正面，黑发松束马尾、象牙色短羽织露出靛蓝领，砖红腰绳和暖褐小药囊。佩刀留鞘。静立重心落在双脚。\n【参考图用途】\n第1张：参考环境明暗、草地与角色的像素颗粒和相对尺度，不取图上的台词与版面。\n第2张：参考建筑实际体量、环境细节密度与前后景焦点，不照搬原作人物。\n第3张：参考局部暖光和阴影层级，不画 UI 和文字。\n第4张：参考小人外轮廓、头身和场景的清晰度关系，不画边框或文字。\n第5张：只认衣色和身份；将旧瘦长比例改成参考图的小头身步行精灵。",
+  "displayName": "satoba-traveler-front"
+}
