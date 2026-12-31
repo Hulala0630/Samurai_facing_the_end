@@ -1,7 +1,7 @@
 {
-  "scope": "桌面地图入口、步行、对话、视角切换、从对决返回原位与点击移动。未测全部胜负及手机专项。",
-  "sourceHash": "6e871f29b1b98e41f4ade14b51ab0457307b7931cce0e996ea2a6e33d58a216d",
-  "previewSha256": "fcde9db72d36a6b2327ae22cca6854cf936b24969a7f200715ed305cd2efcb7c",
+  "scope": "桌面病势计时、阅读暂停、NPC 格挡反击、无前置招架的主动命中、双生命精力条。规则测试覆盖全部三位对手，不代表真人三场通关。",
+  "sourceHash": "3837386147fe5d8506c388f7dd7f55de51ba195ffb835b23750a9426f39d8cab",
+  "previewSha256": "afac6a430db6e417577380a0fc93ef4e780fbe88d27615fe6c2b7e3adcae7141",
   "viewport": [
     1280,
     720
@@ -14,29 +14,34 @@
       "detail": "game,hud"
     },
     {
-      "name": "map-entry",
+      "name": "sickness-map",
+      "ok": true,
+      "detail": "{\"start\":59.834998000000006,\"after\":59.16633133333294}"
+    },
+    {
+      "name": "reader-pauses",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "walk-and-talk",
+      "name": "real-block",
       "ok": true,
-      "detail": "{\"x0\":1240,\"x\":804.5000000000014,\"y\":870,\"near\":0}"
+      "detail": "{\"player\":68,\"npc\":85}"
     },
     {
-      "name": "duel-view",
+      "name": "counter-cost",
+      "ok": true,
+      "detail": "{\"hp\":37.46416466666602,\"edge\":21.532357674624297,\"npc\":64.475}"
+    },
+    {
+      "name": "free-strike",
+      "ok": true,
+      "detail": "{\"damage\":21.597095979421816}"
+    },
+    {
+      "name": "meters",
       "ok": true,
       "detail": ""
-    },
-    {
-      "name": "return-position",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "point-walk",
-      "ok": true,
-      "detail": "{\"x\":981.5790887509787,\"before\":804.5000000000014}"
     }
   ]
 }
